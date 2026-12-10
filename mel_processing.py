@@ -6,12 +6,31 @@ from torch import nn
 import torch.nn.functional as F
 import torch.utils.data
 import numpy as np
-import librosa
-import librosa.util as librosa_util
-from librosa.util import normalize, pad_center, tiny
 from scipy.signal import get_window
 from scipy.io.wavfile import read
-from librosa.filters import mel as librosa_mel_fn
+try:
+    from librosa.filters import mel as librosa_mel_fn
+except ImportError:  # pragma: no cover - pure numpy fallback when librosa is unavailable
+    def librosa_mel_fn(sr, n_fft, n_mels=128, fmin=0.0, fmax=None):
+        if fmax is None:
+            fmax = float(sr) / 2.0
+        def _hz_to_mel(hz):
+            return 2595.0 * np.log10(1.0 + np.asarray(hz, dtype=np.float64) / 700.0)
+        def _mel_to_hz(mel):
+            return 700.0 * (10.0 ** (np.asarray(mel, dtype=np.float64) / 2595.0) - 1.0)
+        fftfreqs = np.linspace(0.0, float(sr) / 2.0, int(1 + n_fft // 2))
+        mel_bins = np.linspace(_hz_to_mel(fmin), _hz_to_mel(fmax), n_mels + 2)
+        hz_bins = _mel_to_hz(mel_bins)
+        fdiff = np.diff(hz_bins)
+        ramps = np.subtract.outer(hz_bins, fftfreqs)
+        weights = np.zeros((n_mels, int(1 + n_fft // 2)), dtype=np.float32)
+        for i in range(n_mels):
+            lower = -ramps[i] / fdiff[i]
+            upper = ramps[i + 2] / fdiff[i + 1]
+            weights[i] = np.maximum(0.0, np.minimum(lower, upper))
+        enorm = 2.0 / (hz_bins[2:n_mels + 2] - hz_bins[:n_mels])
+        weights *= enorm[:, np.newaxis]
+        return weights
 
 MAX_WAV_VALUE = 32768.0
 

@@ -1,0 +1,227 @@
+{
+  "csv_path": "amharic_dataset/CAC_DA_TTS_am_augmented.csv",
+  "wav_dir": "amharic_dataset/wav",
+  "columns": [
+    "speaker",
+    "wav_id",
+    "transcription"
+  ],
+  "total_records": 38439,
+  "valid_records": 27916,
+  "unique_speakers": 198,
+  "speaker_top10": [
+    [
+      "spk111",
+      1569
+    ],
+    [
+      "spk112",
+      744
+    ],
+    [
+      "spk104",
+      360
+    ],
+    [
+      "spk105",
+      360
+    ],
+    [
+      "spk106",
+      360
+    ],
+    [
+      "spk107",
+      360
+    ],
+    [
+      "spk108",
+      360
+    ],
+    [
+      "spk109",
+      360
+    ],
+    [
+      "spk100",
+      360
+    ],
+    [
+      "spk101",
+      360
+    ]
+  ],
+  "speaker_min_count": 3,
+  "speaker_max_count": 1569,
+  "duplicates_count": 0,
+  "duplicates_sample": [],
+  "missing_audio_count": 9790,
+  "missing_audio_sample": [
+    {
+      "row": 18780,
+      "speaker": "spk7",
+      "wav_id": "tr_601_tr07001"
+    },
+    {
+      "row": 18781,
+      "speaker": "spk7",
+      "wav_id": "tr_601_tr07001_fast"
+    },
+    {
+      "row": 18782,
+      "speaker": "spk7",
+      "wav_id": "tr_601_tr07001_slow"
+    },
+    {
+      "row": 18813,
+      "speaker": "spk7",
+      "wav_id": "tr_602_tr07002"
+    },
+    {
+      "row": 18814,
+      "speaker": "spk7",
+      "wav_id": "tr_602_tr07002_fast"
+    },
+    {
+      "row": 18815,
+      "speaker": "spk7",
+      "wav_id": "tr_602_tr07002_slow"
+    },
+    {
+      "row": 18846,
+      "speaker": "spk7",
+      "wav_id": "tr_603_tr07003"
+    },
+    {
+      "row": 18847,
+      "speaker": "spk7",
+      "wav_id": "tr_603_tr07003_fast"
+    },
+    {
+      "row": 18848,
+      "speaker": "spk7",
+      "wav_id": "tr_603_tr07003_slow"
+    },
+    {
+      "row": 18879,
+      "speaker": "spk7",
+      "wav_id": "tr_604_tr07004"
+    }
+  ],
+  "corrupted_audio_count": 733,
+  "corrupted_audio_sample": [
+    {
+      "row": 35118,
+      "path": "amharic_dataset/wav/spk133/2.wav",
+      "error": "file does not start with RIFF id"
+    },
+    {
+      "row": 35121,
+      "path": "amharic_dataset/wav/spk133/3.wav",
+      "error": "file does not start with RIFF id"
+    },
+    {
+      "row": 35124,
+      "path": "amharic_dataset/wav/spk133/4.wav",
+      "error": "file does not start with RIFF id"
+    },
+    {
+      "row": 35127,
+      "path": "amharic_dataset/wav/spk133/5.wav",
+      "error": "file does not start with RIFF id"
+    },
+    {
+      "row": 35130,
+      "path": "amharic_dataset/wav/spk133/6.wav",
+      "error": "file does not start with RIFF id"
+    },
+    {
+      "row": 35133,
+      "path": "amharic_dataset/wav/spk133/7.wav",
+      "error": "file does not start with RIFF id"
+    },
+    {
+      "row": 35136,
+      "path": "amharic_dataset/wav/spk133/8.wav",
+      "error": "file does not start with RIFF id"
+    },
+    {
+      "row": 35139,
+      "path": "amharic_dataset/wav/spk133/9.wav",
+      "error": "file does not start with RIFF id"
+    },
+    {
+      "row": 35142,
+      "path": "amharic_dataset/wav/spk133/10.wav",
+      "error": "file does not start with RIFF id"
+    },
+    {
+      "row": 35145,
+      "path": "amharic_dataset/wav/spk133/11.wav",
+      "error": "file does not start with RIFF id"
+    }
+  ],
+  "empty_audio_count": 0,
+  "empty_transcriptions_count": 0,
+  "non_nfc_records": 0,
+  "latin_records": 0,
+  "digit_records": 33,
+  "audio_readable_count": 27916,
+  "sample_rates": {
+    "16000": 26405,
+    "48000": 1466,
+    "44100": 45
+  },
+  "channels": {
+    "1": 27871,
+    "2": 30,
+    "3": 15
+  },
+  "bit_depths": {
+    "16": 27916
+  },
+  "total_duration_hours": 52.455,
+  "duration_min": 1.612,
+  "duration_max": 25.458,
+  "duration_mean": 6.765,
+  "duration_median": 6.051,
+  "duration_p95": 12.771,
+  "duration_outliers_count": 39,
+  "silent_files_count": 0,
+  "clipped_files_count": 1416,
+  "text_len_min": 8,
+  "text_len_max": 141,
+  "text_len_mean": 51.71,
+  "unique_chars_total": 284,
+  "unique_ethiopic_chars": 258,
+  "ethiopic_chars": "ሀሁሂሃሄህሆለሉሊላሌልሎሏሐሑሒሓሔሕመሙሚማሜምሞሟሠሡሣሥሦረሩሪራሬርሮሯሰሱሲሳሴስሶሷሸሹሺሻሼሽሾሿቀቁቂቃቄቅቆቋበቡቢባቤብቦቧቨቩቪቫቬቭቮቯተቱቲታቴትቶቷቸቹቺቻቼችቾቿኀኃኅኋነኑኒናኔንኖኗኘኙኚኛኜኝኞኟአኡኢኣኤእኦከኩኪካኬክኮኰኲኳኵኸኽወዉዊዋዌውዎዐዑዒዓዔዕዖዘዙዚዛዜዝዞዟዠዡዢዣዤዥዦዧየዩዪያዬይዮደዱዲዳዴድዶዷጀጁጂጃጄጅጆጇገጉጊጋጌግጎጐጓጔጛጠጡጢጣጤጥጦጧጨጩጪጫጬጭጮጯጰጱጲጳጴጵጶጸጹጺጻጼጽጾጿፀፁፂፃፅፆፈፉፊፋፌፍፎፏፐፑፒፓፔፕፖ፡።፣፤",
+  "non_ethiopic_chars": {
+    " ": 347811,
+    "\"": 27,
+    "0": 27,
+    "-": 24,
+    "”": 24,
+    "/": 21,
+    "2": 21,
+    ".": 18,
+    "1": 15,
+    "!": 12,
+    "“": 9,
+    "?": 9,
+    "7": 9,
+    "'": 6,
+    "4": 6,
+    "5": 6,
+    "9": 6,
+    "–": 3,
+    "‹": 3,
+    "›": 3,
+    "﻿": 3,
+    "‘": 3,
+    "’": 3,
+    "8": 3,
+    "«": 3,
+    "»": 3
+  },
+  "unsupported_chars": {}
+}

@@ -31,7 +31,7 @@ def load_checkpoint(checkpoint_path, model, optimizer=None):
   for k, v in state_dict.items():
     try:
       new_state_dict[k] = saved_state_dict[k]
-    except:
+    except KeyError:
       logger.info("%s is not in the checkpoint" % k)
       new_state_dict[k] = v
   if hasattr(model, 'module'):
@@ -43,17 +43,22 @@ def load_checkpoint(checkpoint_path, model, optimizer=None):
   return model, optimizer, learning_rate, iteration
 
 
-def save_checkpoint(model, optimizer, learning_rate, iteration, checkpoint_path):
+def save_checkpoint(model, optimizer, learning_rate, iteration, checkpoint_path, global_step=None):
   logger.info("Saving model and optimizer state at iteration {} to {}".format(
     iteration, checkpoint_path))
   if hasattr(model, 'module'):
     state_dict = model.module.state_dict()
   else:
     state_dict = model.state_dict()
-  torch.save({'model': state_dict,
-              'iteration': iteration,
-              'optimizer': optimizer.state_dict(),
-              'learning_rate': learning_rate}, checkpoint_path)
+  payload = {
+      'model': state_dict,
+      'iteration': iteration,
+      'optimizer': optimizer.state_dict(),
+      'learning_rate': learning_rate,
+  }
+  if global_step is not None:
+    payload['global_step'] = global_step
+  torch.save(payload, checkpoint_path)
 
 
 def summarize(writer, global_step, scalars={}, histograms={}, images={}, audios={}, audio_sampling_rate=22050):
@@ -139,12 +144,47 @@ def load_filepaths_and_text(filename, split="|"):
   return filepaths_and_text
 
 
+def validate_config(hparams):
+  import math
+  from text import get_symbols
+  for section in ("train", "data", "model"):
+    if section not in hparams:
+      raise ValueError(f"Missing required config section: '{section}'")
+  if hparams.data.sampling_rate <= 0:
+    raise ValueError(f"Invalid sampling_rate: {hparams.data.sampling_rate}")
+  if hparams.data.hop_length <= 0 or hparams.data.filter_length <= 0 or hparams.data.win_length <= 0:
+    raise ValueError("filter_length, hop_length, and win_length must be positive.")
+  upsample_prod = math.prod(hparams.model.upsample_rates)
+  if upsample_prod != hparams.data.hop_length:
+    raise ValueError(
+        f"Product of upsample_rates ({upsample_prod}) must equal hop_length ({hparams.data.hop_length})"
+    )
+  if hparams.train.segment_size % hparams.data.hop_length != 0:
+    raise ValueError(
+        f"segment_size ({hparams.train.segment_size}) must be divisible by hop_length ({hparams.data.hop_length})"
+    )
+  get_symbols(getattr(hparams.data, "language", None))
+  return True
+
+
 def get_hparams(init=True):
   parser = argparse.ArgumentParser()
   parser.add_argument('-c', '--config', type=str, default="./configs/base.json",
                       help='JSON file for configuration')
   parser.add_argument('-m', '--model', type=str, required=True,
                       help='Model name')
+  parser.add_argument('-l', '--language', type=str, default=None,
+                      help='Language code override (e.g. am)')
+  parser.add_argument('--max-steps', type=int, default=None,
+                      help='Optional max training steps (useful for smoke tests)')
+  parser.add_argument('--epochs', type=int, default=None,
+                      help='Optional epochs override')
+  parser.add_argument('--batch-size', type=int, default=None,
+                      help='Optional batch size override')
+  parser.add_argument('--training-files', type=str, default=None,
+                      help='Optional training filelist override')
+  parser.add_argument('--validation-files', type=str, default=None,
+                      help='Optional validation filelist override')
   
   args = parser.parse_args()
   model_dir = os.path.join("./logs", args.model)
@@ -155,17 +195,30 @@ def get_hparams(init=True):
   config_path = args.config
   config_save_path = os.path.join(model_dir, "config.json")
   if init:
-    with open(config_path, "r") as f:
+    with open(config_path, "r", encoding="utf-8") as f:
       data = f.read()
-    with open(config_save_path, "w") as f:
-      f.write(data)
+    config = json.loads(data)
+    if args.language is not None:
+      config.setdefault("data", {})["language"] = args.language
+    if args.epochs is not None:
+      config.setdefault("train", {})["epochs"] = args.epochs
+    if args.batch_size is not None:
+      config.setdefault("train", {})["batch_size"] = args.batch_size
+    if args.max_steps is not None:
+      config.setdefault("train", {})["max_steps"] = args.max_steps
+    if args.training_files is not None:
+      config.setdefault("data", {})["training_files"] = args.training_files
+    if args.validation_files is not None:
+      config.setdefault("data", {})["validation_files"] = args.validation_files
+    with open(config_save_path, "w", encoding="utf-8") as f:
+      json.dump(config, f, ensure_ascii=False, indent=2)
   else:
-    with open(config_save_path, "r") as f:
-      data = f.read()
-  config = json.loads(data)
+    with open(config_save_path, "r", encoding="utf-8") as f:
+      config = json.loads(f.read())
   
   hparams = HParams(**config)
   hparams.model_dir = model_dir
+  validate_config(hparams)
   return hparams
 
 

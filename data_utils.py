@@ -8,7 +8,12 @@ import torch.utils.data
 import commons 
 from mel_processing import spectrogram_torch
 from utils import load_wav_to_torch, load_filepaths_and_text
-from text import text_to_sequence, cleaned_text_to_sequence
+from text import (
+  text_to_sequence,
+  cleaned_text_to_sequence,
+  text_to_sequence_for_language,
+  cleaned_text_to_sequence_for_language,
+)
 
 
 class TextAudioLoader(torch.utils.data.Dataset):
@@ -28,6 +33,7 @@ class TextAudioLoader(torch.utils.data.Dataset):
         self.sampling_rate  = hparams.sampling_rate 
 
         self.cleaned_text = getattr(hparams, "cleaned_text", False)
+        self.language = getattr(hparams, "language", None)
 
         self.add_blank = hparams.add_blank
         self.min_text_len = getattr(hparams, "min_text_len", 1)
@@ -49,9 +55,13 @@ class TextAudioLoader(torch.utils.data.Dataset):
         audiopaths_and_text_new = []
         lengths = []
         for audiopath, text in self.audiopaths_and_text:
+            if not os.path.isfile(audiopath):
+                raise FileNotFoundError(f"Audio file listed in manifest not found: {audiopath}")
             if self.min_text_len <= len(text) and len(text) <= self.max_text_len:
                 audiopaths_and_text_new.append([audiopath, text])
                 lengths.append(os.path.getsize(audiopath) // (2 * self.hop_length))
+        if not audiopaths_and_text_new:
+            raise ValueError("No valid samples remained after text length filtering in TextAudioLoader.")
         self.audiopaths_and_text = audiopaths_and_text_new
         self.lengths = lengths
 
@@ -67,6 +77,8 @@ class TextAudioLoader(torch.utils.data.Dataset):
         if sampling_rate != self.sampling_rate:
             raise ValueError("{}: {} SR doesn't match target {} SR".format(
                 filename, sampling_rate, self.sampling_rate))
+        if audio.ndim > 1:
+            audio = audio.mean(dim=-1)
         audio_norm = audio / self.max_wav_value
         audio_norm = audio_norm.unsqueeze(0)
         spec_filename = filename.replace(".wav", ".spec.pt")
@@ -82,9 +94,9 @@ class TextAudioLoader(torch.utils.data.Dataset):
 
     def get_text(self, text):
         if self.cleaned_text:
-            text_norm = cleaned_text_to_sequence(text)
+            text_norm = cleaned_text_to_sequence_for_language(text, self.language)
         else:
-            text_norm = text_to_sequence(text, self.text_cleaners)
+            text_norm = text_to_sequence_for_language(text, self.text_cleaners, self.language)
         if self.add_blank:
             text_norm = commons.intersperse(text_norm, 0)
         text_norm = torch.LongTensor(text_norm)
@@ -166,6 +178,7 @@ class TextAudioSpeakerLoader(torch.utils.data.Dataset):
         self.sampling_rate  = hparams.sampling_rate
 
         self.cleaned_text = getattr(hparams, "cleaned_text", False)
+        self.language = getattr(hparams, "language", None)
 
         self.add_blank = hparams.add_blank
         self.min_text_len = getattr(hparams, "min_text_len", 1)
@@ -186,9 +199,13 @@ class TextAudioSpeakerLoader(torch.utils.data.Dataset):
         audiopaths_sid_text_new = []
         lengths = []
         for audiopath, sid, text in self.audiopaths_sid_text:
+            if not os.path.isfile(audiopath):
+                raise FileNotFoundError(f"Audio file listed in manifest not found: {audiopath}")
             if self.min_text_len <= len(text) and len(text) <= self.max_text_len:
                 audiopaths_sid_text_new.append([audiopath, sid, text])
                 lengths.append(os.path.getsize(audiopath) // (2 * self.hop_length))
+        if not audiopaths_sid_text_new:
+            raise ValueError("No valid samples remained after text length filtering in TextAudioSpeakerLoader.")
         self.audiopaths_sid_text = audiopaths_sid_text_new
         self.lengths = lengths
 
@@ -205,6 +222,8 @@ class TextAudioSpeakerLoader(torch.utils.data.Dataset):
         if sampling_rate != self.sampling_rate:
             raise ValueError("{}: {} SR doesn't match target {} SR".format(
                 filename, sampling_rate, self.sampling_rate))
+        if audio.ndim > 1:
+            audio = audio.mean(dim=-1)
         audio_norm = audio / self.max_wav_value
         audio_norm = audio_norm.unsqueeze(0)
         spec_filename = filename.replace(".wav", ".spec.pt")
@@ -220,9 +239,9 @@ class TextAudioSpeakerLoader(torch.utils.data.Dataset):
 
     def get_text(self, text):
         if self.cleaned_text:
-            text_norm = cleaned_text_to_sequence(text)
+            text_norm = cleaned_text_to_sequence_for_language(text, self.language)
         else:
-            text_norm = text_to_sequence(text, self.text_cleaners)
+            text_norm = text_to_sequence_for_language(text, self.text_cleaners, self.language)
         if self.add_blank:
             text_norm = commons.intersperse(text_norm, 0)
         text_norm = torch.LongTensor(text_norm)
@@ -320,10 +339,13 @@ class DistributedBucketSampler(torch.utils.data.distributed.DistributedSampler):
             if idx_bucket != -1:
                 buckets[idx_bucket].append(i)
   
-        for i in range(len(buckets) - 1, 0, -1):
+        for i in range(len(buckets) - 1, -1, -1):
             if len(buckets[i]) == 0:
                 buckets.pop(i)
-                self.boundaries.pop(i+1)
+                if i + 1 < len(self.boundaries):
+                    self.boundaries.pop(i+1)
+        if not buckets:
+            raise ValueError("No samples fell within DistributedBucketSampler boundaries.")
   
         num_samples_per_bucket = []
         for i in range(len(buckets)):
