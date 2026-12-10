@@ -25,18 +25,20 @@ We also provide the [pretrained models](https://drive.google.com/drive/folders/1
 
 
 ## Pre-requisites
-0. Python >= 3.6
-0. Clone this repository
-0. Install python requirements. Please refer [requirements.txt](requirements.txt)
-    1. You may need to install espeak first: `apt-get install espeak`
+0. Python >= 3.10 (tested through Python 3.14; PyTorch >= 2.1 with CUDA for GPU training)
+0. Clone or upload this repository
+0. Install system and Python requirements. Please refer to [requirements.txt](requirements.txt)
+    1. Install `espeak-ng` (or `espeak`) first: `apt-get update && apt-get install -y espeak-ng`
+    2. Install Python dependencies: `pip install -r requirements.txt` (on Kaggle, this preserves Kaggle's preinstalled CUDA PyTorch)
 0. Download datasets
     1. Download and extract the LJ Speech dataset, then rename or create a link to the dataset folder: `ln -s /path/to/LJSpeech-1.1/wavs DUMMY1`
-    1. For mult-speaker setting, download and extract the VCTK dataset, and downsample wav files to 22050 Hz. Then rename or create a link to the dataset folder: `ln -s /path/to/VCTK-Corpus/downsampled_wavs DUMMY2`
+    1. For multi-speaker setting, download and extract the VCTK dataset, and downsample wav files to 22050 Hz. Then rename or create a link to the dataset folder: `ln -s /path/to/VCTK-Corpus/downsampled_wavs DUMMY2`
 0. Build Monotonic Alignment Search and run preprocessing if you use your own datasets.
 ```sh
-# Cython-version Monotonoic Alignment Search
+# Cython-version Monotonic Alignment Search
 cd monotonic_align
 python setup.py build_ext --inplace
+cd ..
 
 # Preprocessing (g2p) for your own datasets. Preprocessed phonemes for LJ Speech and VCTK have been already provided.
 # python preprocess.py --text_index 1 --filelists filelists/ljs_audio_text_train_filelist.txt filelists/ljs_audio_text_val_filelist.txt filelists/ljs_audio_text_test_filelist.txt 
@@ -44,7 +46,11 @@ python setup.py build_ext --inplace
 ```
 
 
-## Training Exmaple
+## Kaggle GPU Setup & Validation
+To validate the environment, monotonic alignment build, and CUDA training/inference on Kaggle with GPU enabled, open and run [VITS_Environment_Repair_and_GPU_Test.ipynb](VITS_Environment_Repair_and_GPU_Test.ipynb).
+
+
+## Training Example
 ```sh
 # LJ Speech
 python train.py -c configs/ljs_base.json -m ljs_base
