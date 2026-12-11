@@ -34,6 +34,14 @@ from mel_processing import mel_spectrogram_torch, spec_to_mel_torch
 from text.symbols import symbols
 
 
+def _vocabulary(hparams):
+  language = getattr(hparams.data, "language", None)
+  if language:
+    from languages import get_language
+    return get_language(language).vocab_size
+  return len(symbols)
+
+
 torch.backends.cudnn.benchmark = True
 global_step = 0
 
@@ -81,7 +89,7 @@ def run(rank, n_gpus, hps):
         drop_last=False, collate_fn=collate_fn)
 
   net_g = SynthesizerTrn(
-      len(symbols),
+      _vocabulary(hps),
       hps.data.filter_length // 2 + 1,
       hps.train.segment_size // hps.data.hop_length,
       **hps.model).cuda(rank)

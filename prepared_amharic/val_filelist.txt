@@ -1,0 +1,552 @@
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk104/tr_10004_tr097086.wav|6|ጠጁን ኰመኰመ ኰመኰመና ሚስቱን ሲያሰቃያት አደረ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk104/tr_10004_tr097086_fast.wav|6|ጠጁን ኰመኰመ ኰመኰመና ሚስቱን ሲያሰቃያት አደረ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk104/tr_10004_tr097086_slow.wav|6|ጠጁን ኰመኰመ ኰመኰመና ሚስቱን ሲያሰቃያት አደረ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk104/tr_10007_tr097089.wav|6|በሩን እንዲህ በሀይል አታንኳኲ ብዬ አልነበረም እንዴ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk104/tr_10007_tr097089_fast.wav|6|በሩን እንዲህ በሀይል አታንኳኲ ብዬ አልነበረም እንዴ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk104/tr_10007_tr097089_slow.wav|6|በሩን እንዲህ በሀይል አታንኳኲ ብዬ አልነበረም እንዴ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk105/tr_10040_tr098002.wav|7|መለስና ኢሳያስ ማስጠንቀቂያ ደረሳቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk105/tr_10040_tr098002_fast.wav|7|መለስና ኢሳያስ ማስጠንቀቂያ ደረሳቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk105/tr_10040_tr098002_slow.wav|7|መለስና ኢሳያስ ማስጠንቀቂያ ደረሳቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk105/tr_10075_tr098037.wav|7|አብደላ እድሪስ ወደ ግብጽ እንዳይገቡ ታገዱ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk105/tr_10075_tr098037_fast.wav|7|አብደላ እድሪስ ወደ ግብጽ እንዳይገቡ ታገዱ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk105/tr_10075_tr098037_slow.wav|7|አብደላ እድሪስ ወደ ግብጽ እንዳይገቡ ታገዱ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk105/tr_10144_tr098106.wav|7|ተድላ በልጅነቱ ቆረበ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk105/tr_10144_tr098106_fast.wav|7|ተድላ በልጅነቱ ቆረበ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk105/tr_10144_tr098106_slow.wav|7|ተድላ በልጅነቱ ቆረበ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk106/tr_10228_tr099070.wav|8|ኢትዮጵያ የቆዳ ፋብሪካ ኮምፖልቻ እና ሞጆ ቆዳ ፋብሪካዎችም ለሽያጭ ቀርበዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk106/tr_10228_tr099070_fast.wav|8|ኢትዮጵያ የቆዳ ፋብሪካ ኮምፖልቻ እና ሞጆ ቆዳ ፋብሪካዎችም ለሽያጭ ቀርበዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk106/tr_10228_tr099070_slow.wav|8|ኢትዮጵያ የቆዳ ፋብሪካ ኮምፖልቻ እና ሞጆ ቆዳ ፋብሪካዎችም ለሽያጭ ቀርበዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk106/tr_10235_tr099077.wav|8|የአገር ልማትን ምን ያህል እንደሚጐዳ ግልጽ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk106/tr_10235_tr099077_fast.wav|8|የአገር ልማትን ምን ያህል እንደሚጐዳ ግልጽ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk106/tr_10235_tr099077_slow.wav|8|የአገር ልማትን ምን ያህል እንደሚጐዳ ግልጽ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk106/tr_10244_tr099086.wav|8|በጣም ስለሚወደው የመኮንን ወንድም መኮንንን መኳ ነው የሚለው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk106/tr_10244_tr099086_fast.wav|8|በጣም ስለሚወደው የመኮንን ወንድም መኮንንን መኳ ነው የሚለው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk106/tr_10244_tr099086_slow.wav|8|በጣም ስለሚወደው የመኮንን ወንድም መኮንንን መኳ ነው የሚለው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk106/tr_10260_tr099102.wav|8|እንዲያ መሬት አይንካኝ ይል የነበረ ሰው በድንገት ቆረቆዘ አይደል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk106/tr_10260_tr099102_fast.wav|8|እንዲያ መሬት አይንካኝ ይል የነበረ ሰው በድንገት ቆረቆዘ አይደል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk106/tr_10260_tr099102_slow.wav|8|እንዲያ መሬት አይንካኝ ይል የነበረ ሰው በድንገት ቆረቆዘ አይደል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk107/tr_10295_tr100017.wav|9|ገዋኔ አካባቢ ግጭት ተቀስቅሷል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk107/tr_10295_tr100017_fast.wav|9|ገዋኔ አካባቢ ግጭት ተቀስቅሷል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk107/tr_10295_tr100017_slow.wav|9|ገዋኔ አካባቢ ግጭት ተቀስቅሷል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk107/tr_10357_tr100079.wav|9|የአውራጃ አስተዳዳሪው ፖሊስ ይዘው በመድረስ ወዲያውኑ የተለኮሰውን እሳት አጠፉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk107/tr_10357_tr100079_fast.wav|9|የአውራጃ አስተዳዳሪው ፖሊስ ይዘው በመድረስ ወዲያውኑ የተለኮሰውን እሳት አጠፉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk107/tr_10357_tr100079_slow.wav|9|የአውራጃ አስተዳዳሪው ፖሊስ ይዘው በመድረስ ወዲያውኑ የተለኮሰውን እሳት አጠፉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk107/tr_10389_tr100111.wav|9|ትንሹ ልጅ እንጀራ በዶሮ ወጥ ከበላ በኋላ አፉን በደምብ ተጉመጠመጠ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk107/tr_10389_tr100111_fast.wav|9|ትንሹ ልጅ እንጀራ በዶሮ ወጥ ከበላ በኋላ አፉን በደምብ ተጉመጠመጠ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk107/tr_10389_tr100111_slow.wav|9|ትንሹ ልጅ እንጀራ በዶሮ ወጥ ከበላ በኋላ አፉን በደምብ ተጉመጠመጠ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk108/tr_10512_tr53120.wav|10|በላቸውም ነው እንዲህ ተንቆለጳጰሰ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk108/tr_10512_tr53120_fast.wav|10|በላቸውም ነው እንዲህ ተንቆለጳጰሰ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk108/tr_10512_tr53120_slow.wav|10|በላቸውም ነው እንዲህ ተንቆለጳጰሰ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk11/tr_1052_tr11053.wav|12|እስካሁን ስለ ኢሀፓ ውስጣዊ ታሪክ በእጃችን የሚገኘው ዋቢዎች የተስፋዬ መኮንን ይድረስ ለባለታሪኩ እና የክፍሉ ታደሰያ ትውልድ ብቻ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk11/tr_1052_tr11053_fast.wav|12|እስካሁን ስለ ኢሀፓ ውስጣዊ ታሪክ በእጃችን የሚገኘው ዋቢዎች የተስፋዬ መኮንን ይድረስ ለባለታሪኩ እና የክፍሉ ታደሰያ ትውልድ ብቻ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk11/tr_1052_tr11053_slow.wav|12|እስካሁን ስለ ኢሀፓ ውስጣዊ ታሪክ በእጃችን የሚገኘው ዋቢዎች የተስፋዬ መኮንን ይድረስ ለባለታሪኩ እና የክፍሉ ታደሰያ ትውልድ ብቻ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk109/tr_10616_tr04130.wav|11|ዛሬ የበላናት ቀይ ወጥ ሁርጥ ያለች ናት
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk109/tr_10616_tr04130_fast.wav|11|ዛሬ የበላናት ቀይ ወጥ ሁርጥ ያለች ናት
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk109/tr_10616_tr04130_slow.wav|11|ዛሬ የበላናት ቀይ ወጥ ሁርጥ ያለች ናት
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk110/tr_10664_tr13129.wav|13|ዛሬ የበላናት ቀይ ወጥ ሁርጥ ያለች ናት
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk110/tr_10664_tr13129_fast.wav|13|ዛሬ የበላናት ቀይ ወጥ ሁርጥ ያለች ናት
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk110/tr_10664_tr13129_slow.wav|13|ዛሬ የበላናት ቀይ ወጥ ሁርጥ ያለች ናት
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk12/tr_1191_tr12092.wav|23|የዩናይትድ ስቴትስ ኤይድ ባለስልጣን ሊዮናርዶ ሮጀርስ እንደተናገሩት ዩናይትድ ስቴትስ በድርቅ ለተጠቁት አገሮች አራት ነጥብ ሰባት ሚሊዮን ዶላር እንደምትልክ አስታውቀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk12/tr_1191_tr12092_fast.wav|23|የዩናይትድ ስቴትስ ኤይድ ባለስልጣን ሊዮናርዶ ሮጀርስ እንደተናገሩት ዩናይትድ ስቴትስ በድርቅ ለተጠቁት አገሮች አራት ነጥብ ሰባት ሚሊዮን ዶላር እንደምትልክ አስታውቀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk12/tr_1191_tr12092_slow.wav|23|የዩናይትድ ስቴትስ ኤይድ ባለስልጣን ሊዮናርዶ ሮጀርስ እንደተናገሩት ዩናይትድ ስቴትስ በድርቅ ለተጠቁት አገሮች አራት ነጥብ ሰባት ሚሊዮን ዶላር እንደምትልክ አስታውቀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk13/tr_1277_tr13078.wav|34|ፕሬዝዳንት ዶክተር ነጋሶ ጊዳዳ የጻፏቸው ሶስት ደብዳቤዎች እስካሁን ታግደው ቢቆዩም አሁን ይፋ እየወጡ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk13/tr_1277_tr13078_fast.wav|34|ፕሬዝዳንት ዶክተር ነጋሶ ጊዳዳ የጻፏቸው ሶስት ደብዳቤዎች እስካሁን ታግደው ቢቆዩም አሁን ይፋ እየወጡ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk13/tr_1277_tr13078_slow.wav|34|ፕሬዝዳንት ዶክተር ነጋሶ ጊዳዳ የጻፏቸው ሶስት ደብዳቤዎች እስካሁን ታግደው ቢቆዩም አሁን ይፋ እየወጡ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk2/tr_127_tr02027.wav|111|ኢትዮጵያና ግብጽ ስለ አባይ ሊነጋገሩ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk2/tr_127_tr02027_fast.wav|111|ኢትዮጵያና ግብጽ ስለ አባይ ሊነጋገሩ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk2/tr_127_tr02027_slow.wav|111|ኢትዮጵያና ግብጽ ስለ አባይ ሊነጋገሩ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk14/tr_1375_tr14076.wav|45|በሪያድ በተደረገው ስብሰባ ኢትዮጵያውያን ለምን ከኤርትራ እንደማይባረሩ ኤርትራውያኑ ፕሬዝዳንታቸውን ጠይቀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk14/tr_1375_tr14076_fast.wav|45|በሪያድ በተደረገው ስብሰባ ኢትዮጵያውያን ለምን ከኤርትራ እንደማይባረሩ ኤርትራውያኑ ፕሬዝዳንታቸውን ጠይቀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk14/tr_1375_tr14076_slow.wav|45|በሪያድ በተደረገው ስብሰባ ኢትዮጵያውያን ለምን ከኤርትራ እንደማይባረሩ ኤርትራውያኑ ፕሬዝዳንታቸውን ጠይቀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk15/tr_1438_tr15039.wav|56|ምን እንደተባባሉ ግን አላውቅም ብሎ በተጨማሪም በዚሁ ጋዜጣ ላይ አቶ ተስፋዬ ገብረየሱስ የኤርትራን ዴሊጌሽን ሲያናግሩ የኢትዮጵያ ልኡካን ተመልክተዋቸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk15/tr_1438_tr15039_fast.wav|56|ምን እንደተባባሉ ግን አላውቅም ብሎ በተጨማሪም በዚሁ ጋዜጣ ላይ አቶ ተስፋዬ ገብረየሱስ የኤርትራን ዴሊጌሽን ሲያናግሩ የኢትዮጵያ ልኡካን ተመልክተዋቸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk15/tr_1438_tr15039_slow.wav|56|ምን እንደተባባሉ ግን አላውቅም ብሎ በተጨማሪም በዚሁ ጋዜጣ ላይ አቶ ተስፋዬ ገብረየሱስ የኤርትራን ዴሊጌሽን ሲያናግሩ የኢትዮጵያ ልኡካን ተመልክተዋቸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk15/tr_1439_tr15040.wav|56|የሚገርመው የእኛን ቡድን እንዲ ጫውቱ የሚመድቡ ዳኞች ብቃቱና ልምዱ የጐደላቸው ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk15/tr_1439_tr15040_fast.wav|56|የሚገርመው የእኛን ቡድን እንዲ ጫውቱ የሚመድቡ ዳኞች ብቃቱና ልምዱ የጐደላቸው ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk15/tr_1439_tr15040_slow.wav|56|የሚገርመው የእኛን ቡድን እንዲ ጫውቱ የሚመድቡ ዳኞች ብቃቱና ልምዱ የጐደላቸው ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk15/tr_1463_tr15064.wav|56|ይሁንና የሶማሌ ላንድና የፑንትላንድ እንዲሁም ቀሪዎቹ የሶማሊያ አንጃዎች ስለ ኢትዮጵያ በቦታው መገኘትም ሆነ አድርጋለች እያደረገች ነው የሚባለውን እንቅስቃሴ አልተቃወሙም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk15/tr_1463_tr15064_fast.wav|56|ይሁንና የሶማሌ ላንድና የፑንትላንድ እንዲሁም ቀሪዎቹ የሶማሊያ አንጃዎች ስለ ኢትዮጵያ በቦታው መገኘትም ሆነ አድርጋለች እያደረገች ነው የሚባለውን እንቅስቃሴ አልተቃወሙም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk15/tr_1463_tr15064_slow.wav|56|ይሁንና የሶማሌ ላንድና የፑንትላንድ እንዲሁም ቀሪዎቹ የሶማሊያ አንጃዎች ስለ ኢትዮጵያ በቦታው መገኘትም ሆነ አድርጋለች እያደረገች ነው የሚባለውን እንቅስቃሴ አልተቃወሙም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk16/tr_1583_tr16084.wav|67|የኢንተርሚላን ክለብም ጥሩ ተንከባክቦኛል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk16/tr_1583_tr16084_fast.wav|67|የኢንተርሚላን ክለብም ጥሩ ተንከባክቦኛል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk16/tr_1583_tr16084_slow.wav|67|የኢንተርሚላን ክለብም ጥሩ ተንከባክቦኛል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk17/tr_1650_tr17051.wav|78|ይህ እትማችንም እንደ ተለመደው በርካታ አገራዊ ጉዳዮችን አካቷል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk17/tr_1650_tr17051_fast.wav|78|ይህ እትማችንም እንደ ተለመደው በርካታ አገራዊ ጉዳዮችን አካቷል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk17/tr_1650_tr17051_slow.wav|78|ይህ እትማችንም እንደ ተለመደው በርካታ አገራዊ ጉዳዮችን አካቷል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk2/tr_166_tr02066.wav|111|ኤኤፍፒ ከሶስት ሺ በላይ የኤርትራ ኩናማዎች ወደ ኢትዮጵያ ሸሽተው በመግባት የኤርትራ ሰራዊት በሀይል እየመለመላቸው ነው ሲሉ ውንጀላ ሰንዝረዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk2/tr_166_tr02066_fast.wav|111|ኤኤፍፒ ከሶስት ሺ በላይ የኤርትራ ኩናማዎች ወደ ኢትዮጵያ ሸሽተው በመግባት የኤርትራ ሰራዊት በሀይል እየመለመላቸው ነው ሲሉ ውንጀላ ሰንዝረዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk2/tr_166_tr02066_slow.wav|111|ኤኤፍፒ ከሶስት ሺ በላይ የኤርትራ ኩናማዎች ወደ ኢትዮጵያ ሸሽተው በመግባት የኤርትራ ሰራዊት በሀይል እየመለመላቸው ነው ሲሉ ውንጀላ ሰንዝረዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk17/tr_1675_tr17076.wav|78|ይሁን እንጂ አያሌ ኤርትራዊያን ለአመታት ሲመጻደቁባት የነበረባትን ሀገራቸውንና ዜግነታቸውን ክደው ወደ ኢትዮጵያ እየገቡ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk17/tr_1675_tr17076_fast.wav|78|ይሁን እንጂ አያሌ ኤርትራዊያን ለአመታት ሲመጻደቁባት የነበረባትን ሀገራቸውንና ዜግነታቸውን ክደው ወደ ኢትዮጵያ እየገቡ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk17/tr_1675_tr17076_slow.wav|78|ይሁን እንጂ አያሌ ኤርትራዊያን ለአመታት ሲመጻደቁባት የነበረባትን ሀገራቸውንና ዜግነታቸውን ክደው ወደ ኢትዮጵያ እየገቡ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk18/tr_1728_tr18029.wav|89|መላእክት መሳዮቹ ላቁኦተ ርኩሳን መናፍስትም ራቁኦተ በቀሚሳቸው አቧራውን እያቧለሉ ምንጣፍ እንደታቀፉ በፖሊስ እጅ ገቡ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk18/tr_1728_tr18029_fast.wav|89|መላእክት መሳዮቹ ላቁኦተ ርኩሳን መናፍስትም ራቁኦተ በቀሚሳቸው አቧራውን እያቧለሉ ምንጣፍ እንደታቀፉ በፖሊስ እጅ ገቡ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk18/tr_1728_tr18029_slow.wav|89|መላእክት መሳዮቹ ላቁኦተ ርኩሳን መናፍስትም ራቁኦተ በቀሚሳቸው አቧራውን እያቧለሉ ምንጣፍ እንደታቀፉ በፖሊስ እጅ ገቡ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk18/tr_1786_tr18087.wav|89|እና ጥሩ እንቅስቃሴ ሆኖ አይቼዋለሁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk18/tr_1786_tr18087_fast.wav|89|እና ጥሩ እንቅስቃሴ ሆኖ አይቼዋለሁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk18/tr_1786_tr18087_slow.wav|89|እና ጥሩ እንቅስቃሴ ሆኖ አይቼዋለሁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk19/tr_1891_tr19092.wav|100|ወደ ዱባይ የሚጓዙ ሴት ኢትዮጵያውያን በተለያዩ ምክንያት በማሳበብ እንዳይገቡ መታገዳቸውን በተለይ ለሩህ ዝግጅት ክፍል አስታውቀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk19/tr_1891_tr19092_fast.wav|100|ወደ ዱባይ የሚጓዙ ሴት ኢትዮጵያውያን በተለያዩ ምክንያት በማሳበብ እንዳይገቡ መታገዳቸውን በተለይ ለሩህ ዝግጅት ክፍል አስታውቀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk19/tr_1891_tr19092_slow.wav|100|ወደ ዱባይ የሚጓዙ ሴት ኢትዮጵያውያን በተለያዩ ምክንያት በማሳበብ እንዳይገቡ መታገዳቸውን በተለይ ለሩህ ዝግጅት ክፍል አስታውቀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk20/tr_1920_tr20021.wav|112|አንዳንድ ምንጮች ወደ ጣልያን ነው የተጓዙት ይላሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk20/tr_1920_tr20021_fast.wav|112|አንዳንድ ምንጮች ወደ ጣልያን ነው የተጓዙት ይላሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk20/tr_1920_tr20021_slow.wav|112|አንዳንድ ምንጮች ወደ ጣልያን ነው የተጓዙት ይላሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk20/tr_1950_tr20051.wav|112|የታሪክ ምሁር ፕሮፌሰር ታደሰ ታምራት የኢትዮጵያ ኦርቶዶክስ ቤተ ክርስትያን የምተገኝበትን ሁኔታ በተመለከተ አስተያየት ሰጡ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk20/tr_1950_tr20051_fast.wav|112|የታሪክ ምሁር ፕሮፌሰር ታደሰ ታምራት የኢትዮጵያ ኦርቶዶክስ ቤተ ክርስትያን የምተገኝበትን ሁኔታ በተመለከተ አስተያየት ሰጡ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk20/tr_1950_tr20051_slow.wav|112|የታሪክ ምሁር ፕሮፌሰር ታደሰ ታምራት የኢትዮጵያ ኦርቶዶክስ ቤተ ክርስትያን የምተገኝበትን ሁኔታ በተመለከተ አስተያየት ሰጡ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk1/tr_1_tr01001.wav|0|ያንደኛ ደረጃ ትምህርታቸውን ጐንደር ተምረዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk1/tr_1_tr01001_fast.wav|0|ያንደኛ ደረጃ ትምህርታቸውን ጐንደር ተምረዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk1/tr_1_tr01001_slow.wav|0|ያንደኛ ደረጃ ትምህርታቸውን ጐንደር ተምረዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk21/tr_2011_tr21012.wav|116|እስከዛው ድረስ ከኢትዮጵያ አንድ መልስ እናገኛለን ብለን ተስፋ እናደርጋለን
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk21/tr_2011_tr21012_fast.wav|116|እስከዛው ድረስ ከኢትዮጵያ አንድ መልስ እናገኛለን ብለን ተስፋ እናደርጋለን
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk21/tr_2011_tr21012_slow.wav|116|እስከዛው ድረስ ከኢትዮጵያ አንድ መልስ እናገኛለን ብለን ተስፋ እናደርጋለን
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk21/tr_2037_tr21038.wav|116|ክቡር አቶ ጸሀይ ስንት አመት እንዳጫወቱ ቢገልጹልን እኛም ከስህተታችን እንማራለን
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk21/tr_2037_tr21038_fast.wav|116|ክቡር አቶ ጸሀይ ስንት አመት እንዳጫወቱ ቢገልጹልን እኛም ከስህተታችን እንማራለን
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk21/tr_2037_tr21038_slow.wav|116|ክቡር አቶ ጸሀይ ስንት አመት እንዳጫወቱ ቢገልጹልን እኛም ከስህተታችን እንማራለን
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk24/tr_2205_tr23006.wav|118|በተለያዩ የአፍሪካ አገሮች ውስጥ የሚሰሩ ሶስት መቶ ሀያ ኤክስፐርቶች አሉን
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk24/tr_2205_tr23006_fast.wav|118|በተለያዩ የአፍሪካ አገሮች ውስጥ የሚሰሩ ሶስት መቶ ሀያ ኤክስፐርቶች አሉን
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk24/tr_2205_tr23006_slow.wav|118|በተለያዩ የአፍሪካ አገሮች ውስጥ የሚሰሩ ሶስት መቶ ሀያ ኤክስፐርቶች አሉን
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk24/tr_2206_tr23007.wav|118|ፖሊስ በሰጠው ምክርና ማሳሰቢያ ለልጆቻቸው ሲሉ ቤተሰቦቻቸው ሊተባበሩን ይገባል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk24/tr_2206_tr23007_fast.wav|118|ፖሊስ በሰጠው ምክርና ማሳሰቢያ ለልጆቻቸው ሲሉ ቤተሰቦቻቸው ሊተባበሩን ይገባል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk24/tr_2206_tr23007_slow.wav|118|ፖሊስ በሰጠው ምክርና ማሳሰቢያ ለልጆቻቸው ሲሉ ቤተሰቦቻቸው ሊተባበሩን ይገባል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk24/tr_2264_tr23065.wav|118|እንደውም አንድ ከፍተኛ የአፍሪካ ዲፕሎማት የሚስተር የማነ ገብረአብ ወደ አዳራሹ መግባትን ኢንቮለንተሪ ዳንስ የግዳጅ ዳንስ ሲሉ አሽሟጠዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk24/tr_2264_tr23065_fast.wav|118|እንደውም አንድ ከፍተኛ የአፍሪካ ዲፕሎማት የሚስተር የማነ ገብረአብ ወደ አዳራሹ መግባትን ኢንቮለንተሪ ዳንስ የግዳጅ ዳንስ ሲሉ አሽሟጠዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk24/tr_2264_tr23065_slow.wav|118|እንደውም አንድ ከፍተኛ የአፍሪካ ዲፕሎማት የሚስተር የማነ ገብረአብ ወደ አዳራሹ መግባትን ኢንቮለንተሪ ዳንስ የግዳጅ ዳንስ ሲሉ አሽሟጠዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk25/tr_2315_tr24016.wav|119|ዝንጀሮዎቹ እንዲጫወቱብን ያደረገው መንግስት ነው ሲሉ ገበሬዎቹ ያማርራሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk25/tr_2315_tr24016_fast.wav|119|ዝንጀሮዎቹ እንዲጫወቱብን ያደረገው መንግስት ነው ሲሉ ገበሬዎቹ ያማርራሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk25/tr_2315_tr24016_slow.wav|119|ዝንጀሮዎቹ እንዲጫወቱብን ያደረገው መንግስት ነው ሲሉ ገበሬዎቹ ያማርራሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk3/tr_234_tr03034.wav|124|የኦዌን ነገር የሚያሳስብ ነው እያሉ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk3/tr_234_tr03034_fast.wav|124|የኦዌን ነገር የሚያሳስብ ነው እያሉ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk3/tr_234_tr03034_slow.wav|124|የኦዌን ነገር የሚያሳስብ ነው እያሉ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk3/tr_236_tr03036.wav|124|ማክሰኞ ምሽት በተደረጉት ግጥሚያዎች ባንኮች ብርሀንና ሰላምን ሁለት ለአንድ ሲያሸንፍ ታክሲና ኒያላ ሳይሸ ናገፉ ሶስት ለ ሶስት ተለያይተዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk3/tr_236_tr03036_fast.wav|124|ማክሰኞ ምሽት በተደረጉት ግጥሚያዎች ባንኮች ብርሀንና ሰላምን ሁለት ለአንድ ሲያሸንፍ ታክሲና ኒያላ ሳይሸ ናገፉ ሶስት ለ ሶስት ተለያይተዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk3/tr_236_tr03036_slow.wav|124|ማክሰኞ ምሽት በተደረጉት ግጥሚያዎች ባንኮች ብርሀንና ሰላምን ሁለት ለአንድ ሲያሸንፍ ታክሲና ኒያላ ሳይሸ ናገፉ ሶስት ለ ሶስት ተለያይተዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk26/tr_2403_tr25004.wav|120|ግን ከፖለቲካው ይልቅ ወደ ኢኮኖሚያዊ ያተኩራል ብለን እንገምት
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk26/tr_2403_tr25004_fast.wav|120|ግን ከፖለቲካው ይልቅ ወደ ኢኮኖሚያዊ ያተኩራል ብለን እንገምት
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk26/tr_2403_tr25004_slow.wav|120|ግን ከፖለቲካው ይልቅ ወደ ኢኮኖሚያዊ ያተኩራል ብለን እንገምት
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk26/tr_2406_tr25007.wav|120|የጀሚል ያሲን ታናሽ እህት እንደወትሮዋ ቁርስ ለማድረስ በጠዋት ተገኝታለች
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk26/tr_2406_tr25007_fast.wav|120|የጀሚል ያሲን ታናሽ እህት እንደወትሮዋ ቁርስ ለማድረስ በጠዋት ተገኝታለች
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk26/tr_2406_tr25007_slow.wav|120|የጀሚል ያሲን ታናሽ እህት እንደወትሮዋ ቁርስ ለማድረስ በጠዋት ተገኝታለች
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk26/tr_2424_tr25025.wav|120|የኦሮሚያው ፕሬዝዳንት ሀሰን አሊ መክዳታቸውን አመኑ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk26/tr_2424_tr25025_fast.wav|120|የኦሮሚያው ፕሬዝዳንት ሀሰን አሊ መክዳታቸውን አመኑ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk26/tr_2424_tr25025_slow.wav|120|የኦሮሚያው ፕሬዝዳንት ሀሰን አሊ መክዳታቸውን አመኑ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk26/tr_2444_tr25045.wav|120|ዳዊት ዮሀንስ እንደራደር የሚሉ ተቃዋሚዎች ከሀዲዎች ናቸው አሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk26/tr_2444_tr25045_fast.wav|120|ዳዊት ዮሀንስ እንደራደር የሚሉ ተቃዋሚዎች ከሀዲዎች ናቸው አሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk26/tr_2444_tr25045_slow.wav|120|ዳዊት ዮሀንስ እንደራደር የሚሉ ተቃዋሚዎች ከሀዲዎች ናቸው አሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk27/tr_2531_tr26032.wav|121|በተረፈ የክልል አስራ አራት ስፖርት ኮሚሽን የሚተዳደረው በመንግስት በጀት ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk27/tr_2531_tr26032_fast.wav|121|በተረፈ የክልል አስራ አራት ስፖርት ኮሚሽን የሚተዳደረው በመንግስት በጀት ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk27/tr_2531_tr26032_slow.wav|121|በተረፈ የክልል አስራ አራት ስፖርት ኮሚሽን የሚተዳደረው በመንግስት በጀት ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk27/tr_2585_tr26086_fast.wav|121|ወደ ግጥሚያዎች ስንመለስ ቅዳሜ እለት በተደረጉት ግጥሚያዎች ታክሲ ኦሜድላን ሶስት ለሁለት ባንኮች ኪራይ ቤቶችን አንድ ለዜሮ አሸንፈዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk28/tr_2698_tr27099.wav|122|አሸናፊ ቡድኖች ለዋንጫ በመጪው እሁድ እንደሚወዳደሩ ከፌዴሬሽኑ የተገኘው መረጃ ያመለክታል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk28/tr_2698_tr27099_fast.wav|122|አሸናፊ ቡድኖች ለዋንጫ በመጪው እሁድ እንደሚወዳደሩ ከፌዴሬሽኑ የተገኘው መረጃ ያመለክታል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk28/tr_2698_tr27099_slow.wav|122|አሸናፊ ቡድኖች ለዋንጫ በመጪው እሁድ እንደሚወዳደሩ ከፌዴሬሽኑ የተገኘው መረጃ ያመለክታል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk29/tr_2730_tr28031.wav|123|ንግግራቸው አዎንታዊ ገጽታ ይኑረው እንጂ ውስጣቸው በተስፋ መቁረጥ ስሜት የተሞላ ነበር
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk29/tr_2730_tr28031_fast.wav|123|ንግግራቸው አዎንታዊ ገጽታ ይኑረው እንጂ ውስጣቸው በተስፋ መቁረጥ ስሜት የተሞላ ነበር
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk29/tr_2730_tr28031_slow.wav|123|ንግግራቸው አዎንታዊ ገጽታ ይኑረው እንጂ ውስጣቸው በተስፋ መቁረጥ ስሜት የተሞላ ነበር
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk30/tr_2844_tr29045.wav|125|ሬዲዮኖቹ እያንዳንዳቸው ከሶስት መቶ ሀምሳ እስከ አራት መቶ ዶላር ያወጣሉ ተብለው ከወዲሁ ተገምተዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk30/tr_2844_tr29045_fast.wav|125|ሬዲዮኖቹ እያንዳንዳቸው ከሶስት መቶ ሀምሳ እስከ አራት መቶ ዶላር ያወጣሉ ተብለው ከወዲሁ ተገምተዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk30/tr_2844_tr29045_slow.wav|125|ሬዲዮኖቹ እያንዳንዳቸው ከሶስት መቶ ሀምሳ እስከ አራት መቶ ዶላር ያወጣሉ ተብለው ከወዲሁ ተገምተዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk31/tr_2903_tr30004.wav|126|እኔ ይህቺን አህያ ፈልጌ እንዴት ፈንጂውን እንደሸወደችው ለማጣራት እሞክራለሁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk31/tr_2903_tr30004_fast.wav|126|እኔ ይህቺን አህያ ፈልጌ እንዴት ፈንጂውን እንደሸወደችው ለማጣራት እሞክራለሁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk31/tr_2903_tr30004_slow.wav|126|እኔ ይህቺን አህያ ፈልጌ እንዴት ፈንጂውን እንደሸወደችው ለማጣራት እሞክራለሁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk31/tr_2907_tr30008.wav|126|በዚያ ድባሬ ወረራ የተወሰዱ ኢትዮ ሱማሌዎች ወደ ኦጋዴን እየተመለሱ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk31/tr_2907_tr30008_fast.wav|126|በዚያ ድባሬ ወረራ የተወሰዱ ኢትዮ ሱማሌዎች ወደ ኦጋዴን እየተመለሱ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk31/tr_2907_tr30008_slow.wav|126|በዚያ ድባሬ ወረራ የተወሰዱ ኢትዮ ሱማሌዎች ወደ ኦጋዴን እየተመለሱ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk3/tr_291_tr03091.wav|124|የኢትዮጵያና የኤርትራ ብሄራዊ ቡድን ተጫዋቾች ተደባደቡ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk3/tr_291_tr03091_fast.wav|124|የኢትዮጵያና የኤርትራ ብሄራዊ ቡድን ተጫዋቾች ተደባደቡ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk3/tr_291_tr03091_slow.wav|124|የኢትዮጵያና የኤርትራ ብሄራዊ ቡድን ተጫዋቾች ተደባደቡ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk31/tr_2981_tr30082.wav|126|አያይዞን ገደል እሳት የሚከተን ብቻ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk31/tr_2981_tr30082_fast.wav|126|አያይዞን ገደል እሳት የሚከተን ብቻ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk31/tr_2981_tr30082_slow.wav|126|አያይዞን ገደል እሳት የሚከተን ብቻ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk33/tr_3118_tr32019.wav|128|ዳይ ሻለቃ ጸሀዬ ባለ ትዳርና የሶስት ልጆች አባት መሆናቸው ታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk33/tr_3118_tr32019_fast.wav|128|ዳይ ሻለቃ ጸሀዬ ባለ ትዳርና የሶስት ልጆች አባት መሆናቸው ታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk33/tr_3118_tr32019_slow.wav|128|ዳይ ሻለቃ ጸሀዬ ባለ ትዳርና የሶስት ልጆች አባት መሆናቸው ታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk33/tr_3175_tr32076.wav|128|ያናደዳቸው ነገርምን እንደሆን አልታወቀም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk33/tr_3175_tr32076_fast.wav|128|ያናደዳቸው ነገርምን እንደሆን አልታወቀም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk33/tr_3175_tr32076_slow.wav|128|ያናደዳቸው ነገርምን እንደሆን አልታወቀም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk34/tr_3229_tr33030.wav|129|በጨዋታ ውስጥ መሳተፍና ጓደኞቼን ማጫወት ያስደስተኛል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk34/tr_3229_tr33030_fast.wav|129|በጨዋታ ውስጥ መሳተፍና ጓደኞቼን ማጫወት ያስደስተኛል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk34/tr_3229_tr33030_slow.wav|129|በጨዋታ ውስጥ መሳተፍና ጓደኞቼን ማጫወት ያስደስተኛል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk35/tr_3348_tr34049.wav|130|በጣም የሚደንቀኝ ግን ኢትዮጵያ በታሪኳ ለመጀመሪያ ጊዜ ለጠላቶቹዋ ፍላጐት በግልጽ ሽንጡን ገትሮ በሚሟገት መሪ ስትገዛ ማየታችን ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk35/tr_3348_tr34049_fast.wav|130|በጣም የሚደንቀኝ ግን ኢትዮጵያ በታሪኳ ለመጀመሪያ ጊዜ ለጠላቶቹዋ ፍላጐት በግልጽ ሽንጡን ገትሮ በሚሟገት መሪ ስትገዛ ማየታችን ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk35/tr_3371_tr34072.wav|130|አራፍ ሞይ በሙስና የተጨማለቁ ሹማምንትን እንደሚያባርሩ አስታወቁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk35/tr_3371_tr34072_fast.wav|130|አራፍ ሞይ በሙስና የተጨማለቁ ሹማምንትን እንደሚያባርሩ አስታወቁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk35/tr_3371_tr34072_slow.wav|130|አራፍ ሞይ በሙስና የተጨማለቁ ሹማምንትን እንደሚያባርሩ አስታወቁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk35/tr_3391_tr34092.wav|130|አብዛኞቹ ራሱን ለማዳን ሲል እንደ ከዳቸውና አሳልፎ እንደሰጣቸው ያወጋሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk35/tr_3391_tr34092_fast.wav|130|አብዛኞቹ ራሱን ለማዳን ሲል እንደ ከዳቸውና አሳልፎ እንደሰጣቸው ያወጋሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk35/tr_3391_tr34092_slow.wav|130|አብዛኞቹ ራሱን ለማዳን ሲል እንደ ከዳቸውና አሳልፎ እንደሰጣቸው ያወጋሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk35/tr_3395_tr34096.wav|130|ይህ ሊሆን የቻለው ከነጻው ፕሬስ ቤተሰቦች እንዲገኙ ባለ መፈለጋቸው ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk35/tr_3395_tr34096_fast.wav|130|ይህ ሊሆን የቻለው ከነጻው ፕሬስ ቤተሰቦች እንዲገኙ ባለ መፈለጋቸው ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk35/tr_3395_tr34096_slow.wav|130|ይህ ሊሆን የቻለው ከነጻው ፕሬስ ቤተሰቦች እንዲገኙ ባለ መፈለጋቸው ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk36/tr_3402_tr35003.wav|131|የኢትዮጵያውያን ጋዜጠኞች ፍዳ እየባሰ ሄዷል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk36/tr_3402_tr35003_fast.wav|131|የኢትዮጵያውያን ጋዜጠኞች ፍዳ እየባሰ ሄዷል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk36/tr_3402_tr35003_slow.wav|131|የኢትዮጵያውያን ጋዜጠኞች ፍዳ እየባሰ ሄዷል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk36/tr_3407_tr35008.wav|131|ተጨማሪው ስራ ደግሞ አባ ጳውሎስና አባ ገሪማን መነጣጠልና አባ ጳውሎስን ከአምባገነን አስተዳደራቸው በመጠኑም ቢሆን እንዲንሸራተቱ ማድረግ እንደሆነ ተገልጿል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk36/tr_3407_tr35008_fast.wav|131|ተጨማሪው ስራ ደግሞ አባ ጳውሎስና አባ ገሪማን መነጣጠልና አባ ጳውሎስን ከአምባገነን አስተዳደራቸው በመጠኑም ቢሆን እንዲንሸራተቱ ማድረግ እንደሆነ ተገልጿል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk36/tr_3407_tr35008_slow.wav|131|ተጨማሪው ስራ ደግሞ አባ ጳውሎስና አባ ገሪማን መነጣጠልና አባ ጳውሎስን ከአምባገነን አስተዳደራቸው በመጠኑም ቢሆን እንዲንሸራተቱ ማድረግ እንደሆነ ተገልጿል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk36/tr_3436_tr35037.wav|131|ሰሞኑን አውሮፓን ያስጨነቀው የዶፒንግ ጉዳይ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk36/tr_3436_tr35037_fast.wav|131|ሰሞኑን አውሮፓን ያስጨነቀው የዶፒንግ ጉዳይ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk36/tr_3436_tr35037_slow.wav|131|ሰሞኑን አውሮፓን ያስጨነቀው የዶፒንግ ጉዳይ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk36/tr_3497_tr35098.wav|131|አጀንዳችን ያ ቢሆን እዚህ ቦታ ላይ ባልተገናኘን ነበር
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk36/tr_3497_tr35098_fast.wav|131|አጀንዳችን ያ ቢሆን እዚህ ቦታ ላይ ባልተገናኘን ነበር
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk36/tr_3497_tr35098_slow.wav|131|አጀንዳችን ያ ቢሆን እዚህ ቦታ ላይ ባልተገናኘን ነበር
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk37/tr_3513_tr36014.wav|132|እንደውም በብዙ ክልሎች ዘንድ አበረታችና የሚያስደስት የልማት እንቅስቃሴ እየታየ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk37/tr_3513_tr36014_fast.wav|132|እንደውም በብዙ ክልሎች ዘንድ አበረታችና የሚያስደስት የልማት እንቅስቃሴ እየታየ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk37/tr_3513_tr36014_slow.wav|132|እንደውም በብዙ ክልሎች ዘንድ አበረታችና የሚያስደስት የልማት እንቅስቃሴ እየታየ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk37/tr_3532_tr36033.wav|132|እኛ ኢትዮጵያዊያን ለናይጄሪያዊያን ትልቅ ክብር እንዳለንና እንደምንወዳቸው አጫወት ኩና ጥሩ መግባባት ላይ ደርሰን
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk37/tr_3532_tr36033_fast.wav|132|እኛ ኢትዮጵያዊያን ለናይጄሪያዊያን ትልቅ ክብር እንዳለንና እንደምንወዳቸው አጫወት ኩና ጥሩ መግባባት ላይ ደርሰን
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk37/tr_3532_tr36033_slow.wav|132|እኛ ኢትዮጵያዊያን ለናይጄሪያዊያን ትልቅ ክብር እንዳለንና እንደምንወዳቸው አጫወት ኩና ጥሩ መግባባት ላይ ደርሰን
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk37/tr_3590_tr36091.wav|132|የተገኘው ዜና ገልጿል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk37/tr_3590_tr36091_fast.wav|132|የተገኘው ዜና ገልጿል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk37/tr_3590_tr36091_slow.wav|132|የተገኘው ዜና ገልጿል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk38/tr_3606_tr37007.wav|133|ግን ግማሽ የከተማዋ ነዋሪ ኤርትራዊያን ሲሆኑ የቀሩት ትግራዮች ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk38/tr_3606_tr37007_fast.wav|133|ግን ግማሽ የከተማዋ ነዋሪ ኤርትራዊያን ሲሆኑ የቀሩት ትግራዮች ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk38/tr_3606_tr37007_slow.wav|133|ግን ግማሽ የከተማዋ ነዋሪ ኤርትራዊያን ሲሆኑ የቀሩት ትግራዮች ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk38/tr_3614_tr37015.wav|133|ይህ ብቻ ሳይሆን ወቅቱ ተማሪዎች ለሴም ስተር አጋማሽ ፈተና እየተዘጋጁ ባሉበት ወቅት የማታተማሪዎች ተምረው እንዲወጡ መብራት እየጠፋባቸው ተቸገሩ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk38/tr_3614_tr37015_fast.wav|133|ይህ ብቻ ሳይሆን ወቅቱ ተማሪዎች ለሴም ስተር አጋማሽ ፈተና እየተዘጋጁ ባሉበት ወቅት የማታተማሪዎች ተምረው እንዲወጡ መብራት እየጠፋባቸው ተቸገሩ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk38/tr_3614_tr37015_slow.wav|133|ይህ ብቻ ሳይሆን ወቅቱ ተማሪዎች ለሴም ስተር አጋማሽ ፈተና እየተዘጋጁ ባሉበት ወቅት የማታተማሪዎች ተምረው እንዲወጡ መብራት እየጠፋባቸው ተቸገሩ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk38/tr_3615_tr37016.wav|133|አባ ጳውሎስ ኢትዮፕያውያንና ኤርትራውያን መለየት የሚቻልበት ምንም መለኪያ እንደሌለ ተናግረዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk38/tr_3615_tr37016_fast.wav|133|አባ ጳውሎስ ኢትዮፕያውያንና ኤርትራውያን መለየት የሚቻልበት ምንም መለኪያ እንደሌለ ተናግረዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk38/tr_3615_tr37016_slow.wav|133|አባ ጳውሎስ ኢትዮፕያውያንና ኤርትራውያን መለየት የሚቻልበት ምንም መለኪያ እንደሌለ ተናግረዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk38/tr_3654_tr37055.wav|133|በዚህ ምክንያት ብዙ ባይሆኑም ጥቂት ስጋት ያደረባቸው ግለሰቦች ገንዘባቸውን ከኤርትራ አሽሽተዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk38/tr_3654_tr37055_fast.wav|133|በዚህ ምክንያት ብዙ ባይሆኑም ጥቂት ስጋት ያደረባቸው ግለሰቦች ገንዘባቸውን ከኤርትራ አሽሽተዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk38/tr_3654_tr37055_slow.wav|133|በዚህ ምክንያት ብዙ ባይሆኑም ጥቂት ስጋት ያደረባቸው ግለሰቦች ገንዘባቸውን ከኤርትራ አሽሽተዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk38/tr_3698_tr37099.wav|133|አዲሱ የኢትዮጵያ ብሄራዊ ቡድን አሰልጣኝ ስራቸውን ጀመሩ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk38/tr_3698_tr37099_fast.wav|133|አዲሱ የኢትዮጵያ ብሄራዊ ቡድን አሰልጣኝ ስራቸውን ጀመሩ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk38/tr_3698_tr37099_slow.wav|133|አዲሱ የኢትዮጵያ ብሄራዊ ቡድን አሰልጣኝ ስራቸውን ጀመሩ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk39/tr_3796_tr38097.wav|134|ሁለተኛ ለትናንቱ እንጂ ለዛሬው ተጠያቂ የለም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk39/tr_3796_tr38097_fast.wav|134|ሁለተኛ ለትናንቱ እንጂ ለዛሬው ተጠያቂ የለም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk39/tr_3796_tr38097_slow.wav|134|ሁለተኛ ለትናንቱ እንጂ ለዛሬው ተጠያቂ የለም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk40/tr_3803_tr39004.wav|136|እናንት ዬተናግሮ ከሚያና ግር ይሰውራችሁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk40/tr_3803_tr39004_fast.wav|136|እናንት ዬተናግሮ ከሚያና ግር ይሰውራችሁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk40/tr_3803_tr39004_slow.wav|136|እናንት ዬተናግሮ ከሚያና ግር ይሰውራችሁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk40/tr_3868_tr39069.wav|136|የኢትዮጵያ ቡና ተፈጥሯዊና ከፍተኛ የጥራት ደረጃ ያለው ቡና በመሆኑ በሀገራቸው የማስተዋወቅ ተግባር እንደሚያከናውኑም አስታውቀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk40/tr_3868_tr39069_fast.wav|136|የኢትዮጵያ ቡና ተፈጥሯዊና ከፍተኛ የጥራት ደረጃ ያለው ቡና በመሆኑ በሀገራቸው የማስተዋወቅ ተግባር እንደሚያከናውኑም አስታውቀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk40/tr_3868_tr39069_slow.wav|136|የኢትዮጵያ ቡና ተፈጥሯዊና ከፍተኛ የጥራት ደረጃ ያለው ቡና በመሆኑ በሀገራቸው የማስተዋወቅ ተግባር እንደሚያከናውኑም አስታውቀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk40/tr_3887_tr39088.wav|136|አሁን ግን ቴድሮስ ጊዮርጊስ ገባን ሲሰሙምን እንዲህ እንዳራ ኮታቸው ግልጽ አደለም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk40/tr_3887_tr39088_fast.wav|136|አሁን ግን ቴድሮስ ጊዮርጊስ ገባን ሲሰሙምን እንዲህ እንዳራ ኮታቸው ግልጽ አደለም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk40/tr_3887_tr39088_slow.wav|136|አሁን ግን ቴድሮስ ጊዮርጊስ ገባን ሲሰሙምን እንዲህ እንዳራ ኮታቸው ግልጽ አደለም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk42/tr_4013_tr41014.wav|138|ፕሬዝዳን ቶቹ ግን የድንጋጤና የደነዘዘ ፊት ታይቶባቸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk42/tr_4013_tr41014_fast.wav|138|ፕሬዝዳን ቶቹ ግን የድንጋጤና የደነዘዘ ፊት ታይቶባቸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk42/tr_4013_tr41014_slow.wav|138|ፕሬዝዳን ቶቹ ግን የድንጋጤና የደነዘዘ ፊት ታይቶባቸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk42/tr_4037_tr41038.wav|138|ይህንን ነው መረዳት ያለባቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk42/tr_4037_tr41038_fast.wav|138|ይህንን ነው መረዳት ያለባቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk42/tr_4037_tr41038_slow.wav|138|ይህንን ነው መረዳት ያለባቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk42/tr_4071_tr41072.wav|138|እንደ ገናም በአንድ የተለየወቅት አቡነ ጳውሎስ እዚህ ምእራብ ውስጥ ጥናት በሚያደርጉበት ወቅት ስብእናችንን በመናቅ ባሮች በማለት ሰድበውናል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk42/tr_4071_tr41072_fast.wav|138|እንደ ገናም በአንድ የተለየወቅት አቡነ ጳውሎስ እዚህ ምእራብ ውስጥ ጥናት በሚያደርጉበት ወቅት ስብእናችንን በመናቅ ባሮች በማለት ሰድበውናል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk42/tr_4071_tr41072_slow.wav|138|እንደ ገናም በአንድ የተለየወቅት አቡነ ጳውሎስ እዚህ ምእራብ ውስጥ ጥናት በሚያደርጉበት ወቅት ስብእናችንን በመናቅ ባሮች በማለት ሰድበውናል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk42/tr_4083_tr41084.wav|138|ቅባት ያደረኩበት የጠቀለልኩበት ባንዴጅ እንዳይ ዞር ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk42/tr_4083_tr41084_fast.wav|138|ቅባት ያደረኩበት የጠቀለልኩበት ባንዴጅ እንዳይ ዞር ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk42/tr_4083_tr41084_slow.wav|138|ቅባት ያደረኩበት የጠቀለልኩበት ባንዴጅ እንዳይ ዞር ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk1/tr_40_tr01040.wav|0|ያንንማ ፕሮግራም ያወጡት እኮ እነ ክቡር አቶ ይድነቃቸው ተሰማ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk1/tr_40_tr01040_fast.wav|0|ያንንማ ፕሮግራም ያወጡት እኮ እነ ክቡር አቶ ይድነቃቸው ተሰማ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk1/tr_40_tr01040_slow.wav|0|ያንንማ ፕሮግራም ያወጡት እኮ እነ ክቡር አቶ ይድነቃቸው ተሰማ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk43/tr_4139_tr42040.wav|139|የኤቨርተኑን አጥቂ ዳን ፌርጉሰንን ብቻ ነው በእጁ ያስገባው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk43/tr_4139_tr42040_fast.wav|139|የኤቨርተኑን አጥቂ ዳን ፌርጉሰንን ብቻ ነው በእጁ ያስገባው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk43/tr_4139_tr42040_slow.wav|139|የኤቨርተኑን አጥቂ ዳን ፌርጉሰንን ብቻ ነው በእጁ ያስገባው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk43/tr_4149_tr42050.wav|139|የኢጣሊያ መንግስት በኢትዮጵያን ላለ መግደል ዋስትናት ስጠኝ አለች
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk43/tr_4149_tr42050_fast.wav|139|የኢጣሊያ መንግስት በኢትዮጵያን ላለ መግደል ዋስትናት ስጠኝ አለች
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk43/tr_4149_tr42050_slow.wav|139|የኢጣሊያ መንግስት በኢትዮጵያን ላለ መግደል ዋስትናት ስጠኝ አለች
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk43/tr_4166_tr42067.wav|139|ችግሮቻቸው የባሰባቸው ነጋዴዎች ቤተሰቦቻቸው ተፈናቅ ለውንብረቶቻቸው በባንኮች ሌሎች የገንዘብ ተቋማት ተወርሰውባቸው ለሞት ለስቅላት ለስደት ተዳረጉ ብዙዎች መሆናቸውን ነጋዴዎቹ ገልጸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk43/tr_4166_tr42067_fast.wav|139|ችግሮቻቸው የባሰባቸው ነጋዴዎች ቤተሰቦቻቸው ተፈናቅ ለውንብረቶቻቸው በባንኮች ሌሎች የገንዘብ ተቋማት ተወርሰውባቸው ለሞት ለስቅላት ለስደት ተዳረጉ ብዙዎች መሆናቸውን ነጋዴዎቹ ገልጸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk43/tr_4166_tr42067_slow.wav|139|ችግሮቻቸው የባሰባቸው ነጋዴዎች ቤተሰቦቻቸው ተፈናቅ ለውንብረቶቻቸው በባንኮች ሌሎች የገንዘብ ተቋማት ተወርሰውባቸው ለሞት ለስቅላት ለስደት ተዳረጉ ብዙዎች መሆናቸውን ነጋዴዎቹ ገልጸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk5/tr_417_tr05017.wav|145|ፓርላማው የኢንቨስትመንት ረቂቅ አዋጅን አጣጣለው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk5/tr_417_tr05017_fast.wav|145|ፓርላማው የኢንቨስትመንት ረቂቅ አዋጅን አጣጣለው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk5/tr_417_tr05017_slow.wav|145|ፓርላማው የኢንቨስትመንት ረቂቅ አዋጅን አጣጣለው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk44/tr_4243_tr43044.wav|140|ማድሪል ኦል ብራይት የኢትዮጵያ ግዛት መደፈርን የአሜርካ መንግስት እንደማይደግፈው መናገራቸውን የውስጥ አዋቂ ምንጮችን ጠቅሶ በዋሽንግተን የምኒሊክ ወኪል ዘግቧል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk44/tr_4243_tr43044_fast.wav|140|ማድሪል ኦል ብራይት የኢትዮጵያ ግዛት መደፈርን የአሜርካ መንግስት እንደማይደግፈው መናገራቸውን የውስጥ አዋቂ ምንጮችን ጠቅሶ በዋሽንግተን የምኒሊክ ወኪል ዘግቧል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk44/tr_4243_tr43044_slow.wav|140|ማድሪል ኦል ብራይት የኢትዮጵያ ግዛት መደፈርን የአሜርካ መንግስት እንደማይደግፈው መናገራቸውን የውስጥ አዋቂ ምንጮችን ጠቅሶ በዋሽንግተን የምኒሊክ ወኪል ዘግቧል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk44/tr_4283_tr43084.wav|140|ሰሞኑን የተጨዋቾች ዝውውር ተጧጡፏል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk44/tr_4283_tr43084_fast.wav|140|ሰሞኑን የተጨዋቾች ዝውውር ተጧጡፏል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk44/tr_4283_tr43084_slow.wav|140|ሰሞኑን የተጨዋቾች ዝውውር ተጧጡፏል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk45/tr_4348_tr44049.wav|141|ግርማዊት ዳግማዊት ኤልሳቤጥ ፕሬዚዳንቱ ደጐልን ምክትል ፕሬዚዳንት ኒክሰን ታላላቅ የአለም መሪዎች የግርማዊ ጃንሆይ መንግስት ተቀብሎ ያስተናገደው ብቻውን አልነበረም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk45/tr_4348_tr44049_fast.wav|141|ግርማዊት ዳግማዊት ኤልሳቤጥ ፕሬዚዳንቱ ደጐልን ምክትል ፕሬዚዳንት ኒክሰን ታላላቅ የአለም መሪዎች የግርማዊ ጃንሆይ መንግስት ተቀብሎ ያስተናገደው ብቻውን አልነበረም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk45/tr_4348_tr44049_slow.wav|141|ግርማዊት ዳግማዊት ኤልሳቤጥ ፕሬዚዳንቱ ደጐልን ምክትል ፕሬዚዳንት ኒክሰን ታላላቅ የአለም መሪዎች የግርማዊ ጃንሆይ መንግስት ተቀብሎ ያስተናገደው ብቻውን አልነበረም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk46/tr_4497_tr45098.wav|142|አንድ ኢትዮጵያ በኢትዮጵያ የተለያዩ መጠሪያ የተሰጣቸው በርካታ ፓርቲዎች መቋቋማቸው ግልጽ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk46/tr_4497_tr45098_fast.wav|142|አንድ ኢትዮጵያ በኢትዮጵያ የተለያዩ መጠሪያ የተሰጣቸው በርካታ ፓርቲዎች መቋቋማቸው ግልጽ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk46/tr_4497_tr45098_slow.wav|142|አንድ ኢትዮጵያ በኢትዮጵያ የተለያዩ መጠሪያ የተሰጣቸው በርካታ ፓርቲዎች መቋቋማቸው ግልጽ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk1/tr_44_tr01044.wav|0|ስንትና ስንት ጀግኖች እንደ ወጡ ቀርተዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk1/tr_44_tr01044_fast.wav|0|ስንትና ስንት ጀግኖች እንደ ወጡ ቀርተዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk1/tr_44_tr01044_slow.wav|0|ስንትና ስንት ጀግኖች እንደ ወጡ ቀርተዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk47/tr_4542_tr46043.wav|143|ባጠቃላይ አንድን ህዝብ ከአንድ ከረጢት ውስጥ እንክተተው ማለት ጨዋነታችንንም ሆነ ባህላችንን እንደማይፈቅደው በአጽንኦት ገልጸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk47/tr_4542_tr46043_fast.wav|143|ባጠቃላይ አንድን ህዝብ ከአንድ ከረጢት ውስጥ እንክተተው ማለት ጨዋነታችንንም ሆነ ባህላችንን እንደማይፈቅደው በአጽንኦት ገልጸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk47/tr_4542_tr46043_slow.wav|143|ባጠቃላይ አንድን ህዝብ ከአንድ ከረጢት ውስጥ እንክተተው ማለት ጨዋነታችንንም ሆነ ባህላችንን እንደማይፈቅደው በአጽንኦት ገልጸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk5/tr_456_tr05056.wav|145|የቴክኖሎጂ ልቀት አለ የሚባለውም አንዱ ይኸው ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk5/tr_456_tr05056_fast.wav|145|የቴክኖሎጂ ልቀት አለ የሚባለውም አንዱ ይኸው ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk5/tr_456_tr05056_slow.wav|145|የቴክኖሎጂ ልቀት አለ የሚባለውም አንዱ ይኸው ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk48/tr_4600_tr47001.wav|144|የአክሱም ሀውልት ለኢትዮጵያ ህዝብ ታሪካዊና ባህላዊ እሴት እንዳለው ፕሬዚዳንቱ ማብራራታቸውን በሚኒስቴሩ የፕሬስ ኢንፎርሜሽንና ዶኩመንቴሽን ዋና ዳይሬክቶሬት አስታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk48/tr_4600_tr47001_fast.wav|144|የአክሱም ሀውልት ለኢትዮጵያ ህዝብ ታሪካዊና ባህላዊ እሴት እንዳለው ፕሬዚዳንቱ ማብራራታቸውን በሚኒስቴሩ የፕሬስ ኢንፎርሜሽንና ዶኩመንቴሽን ዋና ዳይሬክቶሬት አስታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk48/tr_4600_tr47001_slow.wav|144|የአክሱም ሀውልት ለኢትዮጵያ ህዝብ ታሪካዊና ባህላዊ እሴት እንዳለው ፕሬዚዳንቱ ማብራራታቸውን በሚኒስቴሩ የፕሬስ ኢንፎርሜሽንና ዶኩመንቴሽን ዋና ዳይሬክቶሬት አስታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk48/tr_4657_tr47058.wav|144|የልማት ፈንዱ በትግራይ የሰላሳ ሚሊዮን ብር ፕሮጄክት ሊያከናውን ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk48/tr_4657_tr47058_fast.wav|144|የልማት ፈንዱ በትግራይ የሰላሳ ሚሊዮን ብር ፕሮጄክት ሊያከናውን ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk48/tr_4657_tr47058_slow.wav|144|የልማት ፈንዱ በትግራይ የሰላሳ ሚሊዮን ብር ፕሮጄክት ሊያከናውን ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk51/tr_4765_tr48066.wav|146|መደብደባችንን መታሰራችንን ከትምህርት ገበታ ተፈናቅለን ለስደት መዳረጋችንን በመድረኩ ተጠቅመው ሳያወግዙ ማለፋቸው ያሳዝናል በማለት በመምህራኑ እንዳፈረባቸውና በ እጅጉ እንዳዘነባቸው ገልጿል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk51/tr_4765_tr48066_fast.wav|146|መደብደባችንን መታሰራችንን ከትምህርት ገበታ ተፈናቅለን ለስደት መዳረጋችንን በመድረኩ ተጠቅመው ሳያወግዙ ማለፋቸው ያሳዝናል በማለት በመምህራኑ እንዳፈረባቸውና በ እጅጉ እንዳዘነባቸው ገልጿል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk51/tr_4765_tr48066_slow.wav|146|መደብደባችንን መታሰራችንን ከትምህርት ገበታ ተፈናቅለን ለስደት መዳረጋችንን በመድረኩ ተጠቅመው ሳያወግዙ ማለፋቸው ያሳዝናል በማለት በመምህራኑ እንዳፈረባቸውና በ እጅጉ እንዳዘነባቸው ገልጿል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk51/tr_4795_tr48096.wav|146|ነጻው ፕሬስ የተሸናፊ ወገኖች መሰባሰቢያ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk51/tr_4795_tr48096_fast.wav|146|ነጻው ፕሬስ የተሸናፊ ወገኖች መሰባሰቢያ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk51/tr_4795_tr48096_slow.wav|146|ነጻው ፕሬስ የተሸናፊ ወገኖች መሰባሰቢያ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk52/tr_4814_tr49015.wav|147|በአዋሳ ሰዎች እየታሰሩ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk52/tr_4814_tr49015_fast.wav|147|በአዋሳ ሰዎች እየታሰሩ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk52/tr_4814_tr49015_slow.wav|147|በአዋሳ ሰዎች እየታሰሩ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk52/tr_4817_tr49018.wav|147|የኬንያው ፕሬዝዳንት ከኢትዮጵያ ባለስልጣናት ጋር በኬንያና በኢትዮጵያ ድንበር ሞያሌ አካባቢ በተነሳው ግጭት እንደ መከሩ ዲፕሎማቲክ ምንጮች ጠቁመዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk52/tr_4817_tr49018_fast.wav|147|የኬንያው ፕሬዝዳንት ከኢትዮጵያ ባለስልጣናት ጋር በኬንያና በኢትዮጵያ ድንበር ሞያሌ አካባቢ በተነሳው ግጭት እንደ መከሩ ዲፕሎማቲክ ምንጮች ጠቁመዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk52/tr_4817_tr49018_slow.wav|147|የኬንያው ፕሬዝዳንት ከኢትዮጵያ ባለስልጣናት ጋር በኬንያና በኢትዮጵያ ድንበር ሞያሌ አካባቢ በተነሳው ግጭት እንደ መከሩ ዲፕሎማቲክ ምንጮች ጠቁመዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk52/tr_4880_tr49081.wav|147|ሁለት ሺ አምስት መቶ ኢትዮጵያውያን ትናንትና ከኤርትራ ተባረሩ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk52/tr_4880_tr49081_fast.wav|147|ሁለት ሺ አምስት መቶ ኢትዮጵያውያን ትናንትና ከኤርትራ ተባረሩ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk52/tr_4880_tr49081_slow.wav|147|ሁለት ሺ አምስት መቶ ኢትዮጵያውያን ትናንትና ከኤርትራ ተባረሩ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk53/tr_4986_tr50087.wav|148|ግጥሚያው በትናንትናው ምሽት ተካሂዷል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk53/tr_4986_tr50087_fast.wav|148|ግጥሚያው በትናንትናው ምሽት ተካሂዷል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk53/tr_4986_tr50087_slow.wav|148|ግጥሚያው በትናንትናው ምሽት ተካሂዷል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk54/tr_5000_tr51001.wav|149|የሴቶች ማህበራትና ድርጅቶች ሴቶች በዴሞክራሲያዊ መብታቸው ተጠቃሚ እንዲሆኑ ለማስቻል ሴት ተሿሚዎችን በመጠቆም ተሳትፎ ማድረግ እንደሚችሉም አስታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk54/tr_5000_tr51001_fast.wav|149|የሴቶች ማህበራትና ድርጅቶች ሴቶች በዴሞክራሲያዊ መብታቸው ተጠቃሚ እንዲሆኑ ለማስቻል ሴት ተሿሚዎችን በመጠቆም ተሳትፎ ማድረግ እንደሚችሉም አስታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk54/tr_5000_tr51001_slow.wav|149|የሴቶች ማህበራትና ድርጅቶች ሴቶች በዴሞክራሲያዊ መብታቸው ተጠቃሚ እንዲሆኑ ለማስቻል ሴት ተሿሚዎችን በመጠቆም ተሳትፎ ማድረግ እንደሚችሉም አስታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk54/tr_5031_tr51032.wav|149|ምክንያቱም አዲስ አእምሮ ያስፈልገኛል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk54/tr_5031_tr51032_fast.wav|149|ምክንያቱም አዲስ አእምሮ ያስፈልገኛል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk54/tr_5031_tr51032_slow.wav|149|ምክንያቱም አዲስ አእምሮ ያስፈልገኛል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk54/tr_5071_tr51072.wav|149|ከጥፋት የልማት ሚዛን እንደሚደፋ የታወቀ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk54/tr_5071_tr51072_fast.wav|149|ከጥፋት የልማት ሚዛን እንደሚደፋ የታወቀ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk54/tr_5071_tr51072_slow.wav|149|ከጥፋት የልማት ሚዛን እንደሚደፋ የታወቀ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk55/tr_5149_tr52050.wav|150|የኬንያ ከፍተኛ ትምህርት ተቋማት ተማሪዎቹ ስደተኛ መሆናቸው ግንዛቤ ውስጥ ገብቶ እንደ ኬንያውያን ታይተው በዚያ ልክ እንዲከፍሉ ጥያቄ አቀረቡ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk55/tr_5149_tr52050_fast.wav|150|የኬንያ ከፍተኛ ትምህርት ተቋማት ተማሪዎቹ ስደተኛ መሆናቸው ግንዛቤ ውስጥ ገብቶ እንደ ኬንያውያን ታይተው በዚያ ልክ እንዲከፍሉ ጥያቄ አቀረቡ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk55/tr_5149_tr52050_slow.wav|150|የኬንያ ከፍተኛ ትምህርት ተቋማት ተማሪዎቹ ስደተኛ መሆናቸው ግንዛቤ ውስጥ ገብቶ እንደ ኬንያውያን ታይተው በዚያ ልክ እንዲከፍሉ ጥያቄ አቀረቡ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk55/tr_5160_tr52061_fast.wav|150|ያደጉ አገሮች ዜጐቻቸው የራሳቸውን ምርቶች እንዲገዙ ህዝባዊ የ ስነ ልቦና ዘመቻዎችን በማካሄዳቸው ተወዳዳሪ ሸቀጦች ቢቀርቡላቸው እንኳ የውጭ ምርት እንደማይገዙ ገልጸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk55/tr_5168_tr52069.wav|150|ካፒቴኑ እንዲወርዱና ጐቢኚዎችን እንዲያነጋግሩ ተደረገ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk55/tr_5168_tr52069_fast.wav|150|ካፒቴኑ እንዲወርዱና ጐቢኚዎችን እንዲያነጋግሩ ተደረገ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk55/tr_5168_tr52069_slow.wav|150|ካፒቴኑ እንዲወርዱና ጐቢኚዎችን እንዲያነጋግሩ ተደረገ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk57/tr_5311_tr54012.wav|152|ሁለት ሶስት ልጆቻቸውን ወደ ትግል ልከው ጧሪ ያጡትስ የሰማእታት ቤተሰቦች ምን ሊሰማቸው እንደሚችል መገመት ያዳግታችኋል አንልም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk57/tr_5311_tr54012_fast.wav|152|ሁለት ሶስት ልጆቻቸውን ወደ ትግል ልከው ጧሪ ያጡትስ የሰማእታት ቤተሰቦች ምን ሊሰማቸው እንደሚችል መገመት ያዳግታችኋል አንልም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk57/tr_5311_tr54012_slow.wav|152|ሁለት ሶስት ልጆቻቸውን ወደ ትግል ልከው ጧሪ ያጡትስ የሰማእታት ቤተሰቦች ምን ሊሰማቸው እንደሚችል መገመት ያዳግታችኋል አንልም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk57/tr_5341_tr54042.wav|152|ስድስተኛው የግል ባንክ ተከፈተ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk57/tr_5341_tr54042_fast.wav|152|ስድስተኛው የግል ባንክ ተከፈተ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk57/tr_5341_tr54042_slow.wav|152|ስድስተኛው የግል ባንክ ተከፈተ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk57/tr_5371_tr54072.wav|152|ፈጣሪ ያችን ጉንዳን ከቦት እንደወደቀ ዛፍ እንዳያደርግን ተግተን መስራትና መጸለይ ያስፈለገናል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk57/tr_5371_tr54072_fast.wav|152|ፈጣሪ ያችን ጉንዳን ከቦት እንደወደቀ ዛፍ እንዳያደርግን ተግተን መስራትና መጸለይ ያስፈለገናል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk57/tr_5371_tr54072_slow.wav|152|ፈጣሪ ያችን ጉንዳን ከቦት እንደወደቀ ዛፍ እንዳያደርግን ተግተን መስራትና መጸለይ ያስፈለገናል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk57/tr_5373_tr54074.wav|152|ኢትዮጵያ ደግሞ ከእንግዲህ ከተነኮሱን አንተዋቸውም ባልነው መሰረት ሰራዊታችን ግዳጁን በሚገባ እየተወጣነው ስትል አስታውቃለች
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk57/tr_5373_tr54074_fast.wav|152|ኢትዮጵያ ደግሞ ከእንግዲህ ከተነኮሱን አንተዋቸውም ባልነው መሰረት ሰራዊታችን ግዳጁን በሚገባ እየተወጣነው ስትል አስታውቃለች
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk57/tr_5373_tr54074_slow.wav|152|ኢትዮጵያ ደግሞ ከእንግዲህ ከተነኮሱን አንተዋቸውም ባልነው መሰረት ሰራዊታችን ግዳጁን በሚገባ እየተወጣነው ስትል አስታውቃለች
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk57/tr_5385_tr54086.wav|152|ያው እንደሚታየው የሚበድሉንም አሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk57/tr_5385_tr54086_fast.wav|152|ያው እንደሚታየው የሚበድሉንም አሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk57/tr_5385_tr54086_slow.wav|152|ያው እንደሚታየው የሚበድሉንም አሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk58/tr_5422_tr55023.wav|153|በዚሁ ክልል ጠለፋ በብዛት የሚታይባቸው ዞኖች ጉራጌ ሲዳማ ሰሜን ኦሞና ሀዲያ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk58/tr_5422_tr55023_fast.wav|153|በዚሁ ክልል ጠለፋ በብዛት የሚታይባቸው ዞኖች ጉራጌ ሲዳማ ሰሜን ኦሞና ሀዲያ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk58/tr_5422_tr55023_slow.wav|153|በዚሁ ክልል ጠለፋ በብዛት የሚታይባቸው ዞኖች ጉራጌ ሲዳማ ሰሜን ኦሞና ሀዲያ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk6/tr_545_tr06045.wav|155|የሚያገኙት የወር ደመወዝ ፈጽሞ ኪሳቸው እንደማይገባና ቤተ ክርስቲያኗን በነጻ ለሚያገለግሉ ሰዎችና ለነዳያን ይከፋፈል እንደ ነበር ለማወቅ ችለናል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk6/tr_545_tr06045_fast.wav|155|የሚያገኙት የወር ደመወዝ ፈጽሞ ኪሳቸው እንደማይገባና ቤተ ክርስቲያኗን በነጻ ለሚያገለግሉ ሰዎችና ለነዳያን ይከፋፈል እንደ ነበር ለማወቅ ችለናል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk6/tr_545_tr06045_slow.wav|155|የሚያገኙት የወር ደመወዝ ፈጽሞ ኪሳቸው እንደማይገባና ቤተ ክርስቲያኗን በነጻ ለሚያገለግሉ ሰዎችና ለነዳያን ይከፋፈል እንደ ነበር ለማወቅ ችለናል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk58/tr_5494_tr55095.wav|153|ይህንን እንዴት ያዩታል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk58/tr_5494_tr55095_fast.wav|153|ይህንን እንዴት ያዩታል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk58/tr_5494_tr55095_slow.wav|153|ይህንን እንዴት ያዩታል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk59/tr_5517_tr56018.wav|154|እነዚሁ ኢትዮጵያዊያን በኤርትራ ውስጥ የሚኖሩ መሆናቸውንም መጽሄቱ አስታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk59/tr_5517_tr56018_fast.wav|154|እነዚሁ ኢትዮጵያዊያን በኤርትራ ውስጥ የሚኖሩ መሆናቸውንም መጽሄቱ አስታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk59/tr_5517_tr56018_slow.wav|154|እነዚሁ ኢትዮጵያዊያን በኤርትራ ውስጥ የሚኖሩ መሆናቸውንም መጽሄቱ አስታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk59/tr_5594_tr56095.wav|154|መስሪያ ቤቱ ብዙ ወጪ እያወጣ ባለሙያዎችን ወደ ውጭ አገር ልኮ ያስተምራል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk59/tr_5594_tr56095_fast.wav|154|መስሪያ ቤቱ ብዙ ወጪ እያወጣ ባለሙያዎችን ወደ ውጭ አገር ልኮ ያስተምራል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk59/tr_5594_tr56095_slow.wav|154|መስሪያ ቤቱ ብዙ ወጪ እያወጣ ባለሙያዎችን ወደ ውጭ አገር ልኮ ያስተምራል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk60/tr_5612_tr57013.wav|156|ከባንክ አካባቢ ካገኘነው መረጃ መረዳት እንደሚቻለው አቶ ገዛኸኝ ይኸንን ደንብ አያሟሉም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk60/tr_5612_tr57013_fast.wav|156|ከባንክ አካባቢ ካገኘነው መረጃ መረዳት እንደሚቻለው አቶ ገዛኸኝ ይኸንን ደንብ አያሟሉም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk60/tr_5612_tr57013_slow.wav|156|ከባንክ አካባቢ ካገኘነው መረጃ መረዳት እንደሚቻለው አቶ ገዛኸኝ ይኸንን ደንብ አያሟሉም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk60/tr_5617_tr57018.wav|156|በአስመራ ምጽዋ እንዲሁም አሰብ ከተሞች እንደሚኖሩ የተገለጸው እነዚህ ኢትዮጵያውያን ወደ ሳዋ የውትድርና ካምፕ መወሰዳቸውም ታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk60/tr_5617_tr57018_fast.wav|156|በአስመራ ምጽዋ እንዲሁም አሰብ ከተሞች እንደሚኖሩ የተገለጸው እነዚህ ኢትዮጵያውያን ወደ ሳዋ የውትድርና ካምፕ መወሰዳቸውም ታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk60/tr_5617_tr57018_slow.wav|156|በአስመራ ምጽዋ እንዲሁም አሰብ ከተሞች እንደሚኖሩ የተገለጸው እነዚህ ኢትዮጵያውያን ወደ ሳዋ የውትድርና ካምፕ መወሰዳቸውም ታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk60/tr_5675_tr57076.wav|156|ኢህአዴጐች ዛሬ ነገና ሀሙስ ጉባኤያቸውን ይጀምራሉ ኦህዴድ ትናንትና ጀምሯል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk60/tr_5675_tr57076_fast.wav|156|ኢህአዴጐች ዛሬ ነገና ሀሙስ ጉባኤያቸውን ይጀምራሉ ኦህዴድ ትናንትና ጀምሯል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk60/tr_5675_tr57076_slow.wav|156|ኢህአዴጐች ዛሬ ነገና ሀሙስ ጉባኤያቸውን ይጀምራሉ ኦህዴድ ትናንትና ጀምሯል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk61/tr_5775_tr58076.wav|157|ሶስቱ የኢህአዴግ አባል ድርጅቶች ከዛሬ ጀምሮ እስከ ፊታችን ሀሙስ ድረስ ጉባኤያቸውን ይጀምራሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk61/tr_5775_tr58076_fast.wav|157|ሶስቱ የኢህአዴግ አባል ድርጅቶች ከዛሬ ጀምሮ እስከ ፊታችን ሀሙስ ድረስ ጉባኤያቸውን ይጀምራሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk61/tr_5775_tr58076_slow.wav|157|ሶስቱ የኢህአዴግ አባል ድርጅቶች ከዛሬ ጀምሮ እስከ ፊታችን ሀሙስ ድረስ ጉባኤያቸውን ይጀምራሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk62/tr_5804_tr59005.wav|158|ነገር ግን ልማትና ክርስቲያናዊ ተራድኦ ኮሚሽን ስለተባለው ገንዘብ የሂሳብ ደረሰኝ ማግኘት ቀርቶ ስለ ጉዳዩ ምንም የሚያውቀው ነገር እንደሌለ አስታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk62/tr_5804_tr59005_fast.wav|158|ነገር ግን ልማትና ክርስቲያናዊ ተራድኦ ኮሚሽን ስለተባለው ገንዘብ የሂሳብ ደረሰኝ ማግኘት ቀርቶ ስለ ጉዳዩ ምንም የሚያውቀው ነገር እንደሌለ አስታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk62/tr_5804_tr59005_slow.wav|158|ነገር ግን ልማትና ክርስቲያናዊ ተራድኦ ኮሚሽን ስለተባለው ገንዘብ የሂሳብ ደረሰኝ ማግኘት ቀርቶ ስለ ጉዳዩ ምንም የሚያውቀው ነገር እንደሌለ አስታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk62/tr_5823_tr59024.wav|158|አምስት ተቃዋሚ ፓርቲዎች ለኮፊ አናን ጻፉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk62/tr_5823_tr59024_fast.wav|158|አምስት ተቃዋሚ ፓርቲዎች ለኮፊ አናን ጻፉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk62/tr_5823_tr59024_slow.wav|158|አምስት ተቃዋሚ ፓርቲዎች ለኮፊ አናን ጻፉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk62/tr_5824_tr59025.wav|158|ባዶ እጃቸውን በልጅነታቸው ወደ ኢትዮጵያ የመጡት ገብረተንሳይ ተድላ ዛሬ በከተማችን አሉ ከሚባሉ ከፍተኛ ባለሀብቶች አንዱ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk62/tr_5824_tr59025_fast.wav|158|ባዶ እጃቸውን በልጅነታቸው ወደ ኢትዮጵያ የመጡት ገብረተንሳይ ተድላ ዛሬ በከተማችን አሉ ከሚባሉ ከፍተኛ ባለሀብቶች አንዱ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk62/tr_5824_tr59025_slow.wav|158|ባዶ እጃቸውን በልጅነታቸው ወደ ኢትዮጵያ የመጡት ገብረተንሳይ ተድላ ዛሬ በከተማችን አሉ ከሚባሉ ከፍተኛ ባለሀብቶች አንዱ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk62/tr_5860_tr59061.wav|158|ያደጉ አገሮች ዜጐቻቸው የራሳቸው ምርቶች እንዲገዙ ህዝባዊ ስነ ልቦና ዘመቻቸውን በማካሄዳቸው ተወዳዳሪ ሸቀጦች ቢቀርቡላቸው እንኳን የውጭ ምርት እንደማይገዙ ገልጸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk62/tr_5860_tr59061_fast.wav|158|ያደጉ አገሮች ዜጐቻቸው የራሳቸው ምርቶች እንዲገዙ ህዝባዊ ስነ ልቦና ዘመቻቸውን በማካሄዳቸው ተወዳዳሪ ሸቀጦች ቢቀርቡላቸው እንኳን የውጭ ምርት እንደማይገዙ ገልጸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk62/tr_5860_tr59061_slow.wav|158|ያደጉ አገሮች ዜጐቻቸው የራሳቸው ምርቶች እንዲገዙ ህዝባዊ ስነ ልቦና ዘመቻቸውን በማካሄዳቸው ተወዳዳሪ ሸቀጦች ቢቀርቡላቸው እንኳን የውጭ ምርት እንደማይገዙ ገልጸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk63/tr_5993_tr60094.wav|159|ተቃዋሚን መደገፍ ቢሆንስ ወንጀል አይደልም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk63/tr_5993_tr60094_fast.wav|159|ተቃዋሚን መደገፍ ቢሆንስ ወንጀል አይደልም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk63/tr_5993_tr60094_slow.wav|159|ተቃዋሚን መደገፍ ቢሆንስ ወንጀል አይደልም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk64/tr_6011_tr61012.wav|160|የባንክ ሰራተኛው ስድስት ሚሊዮን ብር ሲያጭበረብሩ ተያዙ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk64/tr_6011_tr61012_fast.wav|160|የባንክ ሰራተኛው ስድስት ሚሊዮን ብር ሲያጭበረብሩ ተያዙ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk64/tr_6011_tr61012_slow.wav|160|የባንክ ሰራተኛው ስድስት ሚሊዮን ብር ሲያጭበረብሩ ተያዙ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk64/tr_6012_tr61013.wav|160|ማሸነፋችንን እንጂ ስለምንና በምን እንዳሸነፍን የሚያስረዳን አላገኘንም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk64/tr_6012_tr61013_fast.wav|160|ማሸነፋችንን እንጂ ስለምንና በምን እንዳሸነፍን የሚያስረዳን አላገኘንም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk64/tr_6012_tr61013_slow.wav|160|ማሸነፋችንን እንጂ ስለምንና በምን እንዳሸነፍን የሚያስረዳን አላገኘንም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk64/tr_6033_tr61034.wav|160|እንደው ግን ትንሽ እንኳን ጥርጣሬ ውስጥ የገባችሁበት እለት የለም ነበር
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk64/tr_6033_tr61034_fast.wav|160|እንደው ግን ትንሽ እንኳን ጥርጣሬ ውስጥ የገባችሁበት እለት የለም ነበር
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk64/tr_6033_tr61034_slow.wav|160|እንደው ግን ትንሽ እንኳን ጥርጣሬ ውስጥ የገባችሁበት እለት የለም ነበር
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk64/tr_6072_tr61073.wav|160|የግብጽ ኢምባሲ ሰራተኛ ሽሪፍፋ አድ ነጊብ በዲፕሎማት የማይደፈር መብት ተጠቅሞ ወደ ኢትዮጵያ ያስገባው የኮንትሮባንድ እቃ በጉምሩክ ሰራተኞች ተያዘ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk64/tr_6072_tr61073_fast.wav|160|የግብጽ ኢምባሲ ሰራተኛ ሽሪፍፋ አድ ነጊብ በዲፕሎማት የማይደፈር መብት ተጠቅሞ ወደ ኢትዮጵያ ያስገባው የኮንትሮባንድ እቃ በጉምሩክ ሰራተኞች ተያዘ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk64/tr_6072_tr61073_slow.wav|160|የግብጽ ኢምባሲ ሰራተኛ ሽሪፍፋ አድ ነጊብ በዲፕሎማት የማይደፈር መብት ተጠቅሞ ወደ ኢትዮጵያ ያስገባው የኮንትሮባንድ እቃ በጉምሩክ ሰራተኞች ተያዘ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk64/tr_6095_tr61096.wav|160|መለስ ዜናዊ ደጋፊዎቻቸውን አሜሪካንና ኢሳያስን ክደው ወደ ሱዳን ይላጠቃሉ የሚለው ተስፋ ጠባብ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk64/tr_6095_tr61096_fast.wav|160|መለስ ዜናዊ ደጋፊዎቻቸውን አሜሪካንና ኢሳያስን ክደው ወደ ሱዳን ይላጠቃሉ የሚለው ተስፋ ጠባብ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk64/tr_6095_tr61096_slow.wav|160|መለስ ዜናዊ ደጋፊዎቻቸውን አሜሪካንና ኢሳያስን ክደው ወደ ሱዳን ይላጠቃሉ የሚለው ተስፋ ጠባብ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk66/tr_6238_tr63039.wav|162|ይህ ተጽእኖ አላደረገም ተስፋዬ ይህን እንኳን ከእናንተ ነው የምሰማው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk66/tr_6238_tr63039_fast.wav|162|ይህ ተጽእኖ አላደረገም ተስፋዬ ይህን እንኳን ከእናንተ ነው የምሰማው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk66/tr_6238_tr63039_slow.wav|162|ይህ ተጽእኖ አላደረገም ተስፋዬ ይህን እንኳን ከእናንተ ነው የምሰማው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk67/tr_6332_tr64033.wav|163|እናም አባባላቸው ተቀባይነት አለው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk67/tr_6332_tr64033_fast.wav|163|እናም አባባላቸው ተቀባይነት አለው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk67/tr_6332_tr64033_slow.wav|163|እናም አባባላቸው ተቀባይነት አለው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk67/tr_6357_tr64058.wav|163|የኢትዮጵያ አምባሲ ወጣቶቹን ለማስቀረት ጥረት ቢያደርግም የኤርትራ መንግስት ግን እንዳልተቀበለው አንዳንድ ሰዎች ይገልጻሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk67/tr_6357_tr64058_fast.wav|163|የኢትዮጵያ አምባሲ ወጣቶቹን ለማስቀረት ጥረት ቢያደርግም የኤርትራ መንግስት ግን እንዳልተቀበለው አንዳንድ ሰዎች ይገልጻሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk67/tr_6357_tr64058_slow.wav|163|የኢትዮጵያ አምባሲ ወጣቶቹን ለማስቀረት ጥረት ቢያደርግም የኤርትራ መንግስት ግን እንዳልተቀበለው አንዳንድ ሰዎች ይገልጻሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk68/tr_6461_tr65062.wav|164|የፓትርያርኩ የሮማንያ ጉዞ ነቀፌታን አስከተለ ተቃውሞውም ነቀፌታውም ከተጧጧፈባቸው አመታት ተቆጥረዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk68/tr_6461_tr65062_fast.wav|164|የፓትርያርኩ የሮማንያ ጉዞ ነቀፌታን አስከተለ ተቃውሞውም ነቀፌታውም ከተጧጧፈባቸው አመታት ተቆጥረዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk68/tr_6461_tr65062_slow.wav|164|የፓትርያርኩ የሮማንያ ጉዞ ነቀፌታን አስከተለ ተቃውሞውም ነቀፌታውም ከተጧጧፈባቸው አመታት ተቆጥረዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk68/tr_6467_tr65068.wav|164|በኢትዮጵያ እንዳየነው ኤርትራውያኑና አስተባባሪዎቻቸው እዚያም ህግና ስነ ስርአትን ጥሰው የአካባቢውን ህዝብ ሰላም አደፍርሰው ስለተገኙ በፖሊሶችና በሄሊኮፕተሮች እስከመበተን ደርሰዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk68/tr_6467_tr65068_fast.wav|164|በኢትዮጵያ እንዳየነው ኤርትራውያኑና አስተባባሪዎቻቸው እዚያም ህግና ስነ ስርአትን ጥሰው የአካባቢውን ህዝብ ሰላም አደፍርሰው ስለተገኙ በፖሊሶችና በሄሊኮፕተሮች እስከመበተን ደርሰዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk68/tr_6467_tr65068_slow.wav|164|በኢትዮጵያ እንዳየነው ኤርትራውያኑና አስተባባሪዎቻቸው እዚያም ህግና ስነ ስርአትን ጥሰው የአካባቢውን ህዝብ ሰላም አደፍርሰው ስለተገኙ በፖሊሶችና በሄሊኮፕተሮች እስከመበተን ደርሰዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk1/tr_6_tr01006.wav|0|ከትምክህት እንዳይቆጠርብን እንጂ በአለም ታሪክ ውስጥ በነጮች ያልተረገጠች አገር ኢትዮጵያ ናት
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk1/tr_6_tr01006_fast.wav|0|ከትምክህት እንዳይቆጠርብን እንጂ በአለም ታሪክ ውስጥ በነጮች ያልተረገጠች አገር ኢትዮጵያ ናት
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk1/tr_6_tr01006_slow.wav|0|ከትምክህት እንዳይቆጠርብን እንጂ በአለም ታሪክ ውስጥ በነጮች ያልተረገጠች አገር ኢትዮጵያ ናት
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk1/tr_88_tr01088.wav|0|በኔ ላይ እምነት እንዳለው ገለጸልኝ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk1/tr_88_tr01088_fast.wav|0|በኔ ላይ እምነት እንዳለው ገለጸልኝ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk1/tr_88_tr01088_slow.wav|0|በኔ ላይ እምነት እንዳለው ገለጸልኝ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk10/tr_907_tr10008.wav|1|የበለጠ የጥፈት መልእክተኞችን ለማጥፋት እንድንተጋ ያደርገናል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk10/tr_907_tr10008_fast.wav|1|የበለጠ የጥፈት መልእክተኞችን ለማጥፋት እንድንተጋ ያደርገናል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk10/tr_907_tr10008_slow.wav|1|የበለጠ የጥፈት መልእክተኞችን ለማጥፋት እንድንተጋ ያደርገናል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk10/tr_910_tr10011.wav|1|ሱዳን የኢትዮጵያ ዲፕሎማሲያዊ ውክልና ወደ አምባሳደር ደረጃ እንዲያድግ ጠየቀች
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk10/tr_910_tr10011_fast.wav|1|ሱዳን የኢትዮጵያ ዲፕሎማሲያዊ ውክልና ወደ አምባሳደር ደረጃ እንዲያድግ ጠየቀች
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk10/tr_910_tr10011_slow.wav|1|ሱዳን የኢትዮጵያ ዲፕሎማሲያዊ ውክልና ወደ አምባሳደር ደረጃ እንዲያድግ ጠየቀች
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk10/tr_911_tr10012.wav|1|ስለዚህ ትናንት የተባለውን ማወቅ እፈለጋለሁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk10/tr_911_tr10012_fast.wav|1|ስለዚህ ትናንት የተባለውን ማወቅ እፈለጋለሁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk10/tr_911_tr10012_slow.wav|1|ስለዚህ ትናንት የተባለውን ማወቅ እፈለጋለሁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk100/tr_9477_tr093039.wav|2|አገልግሎቱ የኢትዮጵያ ቴሌኮሚኒኬሽን ኮርፖሬሽን ከሀገር አቀፍ ጋር ተቀናጅቶ እንዲሰራ እንደሚደረግ ታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk100/tr_9477_tr093039_fast.wav|2|አገልግሎቱ የኢትዮጵያ ቴሌኮሚኒኬሽን ኮርፖሬሽን ከሀገር አቀፍ ጋር ተቀናጅቶ እንዲሰራ እንደሚደረግ ታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk100/tr_9477_tr093039_slow.wav|2|አገልግሎቱ የኢትዮጵያ ቴሌኮሚኒኬሽን ኮርፖሬሽን ከሀገር አቀፍ ጋር ተቀናጅቶ እንዲሰራ እንደሚደረግ ታውቋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk10/tr_967_tr10068.wav|1|በማጠቃለያውም በእርዳታ አሰባሰቡ ወቅት ኢህአዲግ በበጎ አይነት የማይመለከታቸው ነበር በአሸባሪነት ጠርጥሬ ያሳያል፤ የሚላቸው ኢትዮጵያውያን የህግ ታራሚዎች ሳይቀሩ በእርዳታው ተሳትፎ ማድረጋቸውን አመልክተዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk10/tr_967_tr10068_fast.wav|1|በማጠቃለያውም በእርዳታ አሰባሰቡ ወቅት ኢህአዲግ በበጎ አይነት የማይመለከታቸው ነበር በአሸባሪነት ጠርጥሬ ያሳያል፤ የሚላቸው ኢትዮጵያውያን የህግ ታራሚዎች ሳይቀሩ በእርዳታው ተሳትፎ ማድረጋቸውን አመልክተዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk10/tr_967_tr10068_slow.wav|1|በማጠቃለያውም በእርዳታ አሰባሰቡ ወቅት ኢህአዲግ በበጎ አይነት የማይመለከታቸው ነበር በአሸባሪነት ጠርጥሬ ያሳያል፤ የሚላቸው ኢትዮጵያውያን የህግ ታራሚዎች ሳይቀሩ በእርዳታው ተሳትፎ ማድረጋቸውን አመልክተዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk10/tr_971_tr10072.wav|1|የኦርቶዶክስና የፕሮቴስታንት እምነቶች ልዩነት የሚያስ ገነዝብ ትምህርት ተጀምሯል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk10/tr_971_tr10072_fast.wav|1|የኦርቶዶክስና የፕሮቴስታንት እምነቶች ልዩነት የሚያስ ገነዝብ ትምህርት ተጀምሯል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk10/tr_971_tr10072_slow.wav|1|የኦርቶዶክስና የፕሮቴስታንት እምነቶች ልዩነት የሚያስ ገነዝብ ትምህርት ተጀምሯል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk102/tr_9723_tr095045.wav|4|ብዙ ጊዜ ስትስቅና ስት ግባባ ይታያል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk102/tr_9723_tr095045_fast.wav|4|ብዙ ጊዜ ስትስቅና ስት ግባባ ይታያል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk102/tr_9723_tr095045_slow.wav|4|ብዙ ጊዜ ስትስቅና ስት ግባባ ይታያል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk103/tr_9813_tr096015.wav|5|አንቶኒ ሌክ በኢትዮጵያና ኤርትራ እየተንቀሳቀሱ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk103/tr_9813_tr096015_fast.wav|5|አንቶኒ ሌክ በኢትዮጵያና ኤርትራ እየተንቀሳቀሱ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk103/tr_9813_tr096015_slow.wav|5|አንቶኒ ሌክ በኢትዮጵያና ኤርትራ እየተንቀሳቀሱ ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk104/tr_9949_tr097031.wav|6|አቶ ሰለሞን መታገዳቸውን የሚገልጽ ደብዳቤ አልደረሳቸውም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk104/tr_9949_tr097031_fast.wav|6|አቶ ሰለሞን መታገዳቸውን የሚገልጽ ደብዳቤ አልደረሳቸውም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk104/tr_9949_tr097031_slow.wav|6|አቶ ሰለሞን መታገዳቸውን የሚገልጽ ደብዳቤ አልደረሳቸውም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37768178.wav|14|የአንጎላ መንግሥት ያወጣው ቁጥር አናሳ እንደሆነ እና ክትትልም ስለማያደርጉ አሃዙ በጣም ከፍ ያለ ነው ብሏል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37768178_fast.wav|14|የአንጎላ መንግሥት ያወጣው ቁጥር አናሳ እንደሆነ እና ክትትልም ስለማያደርጉ አሃዙ በጣም ከፍ ያለ ነው ብሏል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37768178_slow.wav|14|የአንጎላ መንግሥት ያወጣው ቁጥር አናሳ እንደሆነ እና ክትትልም ስለማያደርጉ አሃዙ በጣም ከፍ ያለ ነው ብሏል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37782764.wav|14|የበዳዩ በደል ተዘርዝሮ ሂሳብ ወደ ማወራረድ አልተገባም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37782764_fast.wav|14|የበዳዩ በደል ተዘርዝሮ ሂሳብ ወደ ማወራረድ አልተገባም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37782764_slow.wav|14|የበዳዩ በደል ተዘርዝሮ ሂሳብ ወደ ማወራረድ አልተገባም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37782827.wav|14|ይህንን ማንም አያውቅም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37782827_fast.wav|14|ይህንን ማንም አያውቅም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37782827_slow.wav|14|ይህንን ማንም አያውቅም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37782861.wav|14|ፎረስት በሜዳቸው ያለመሸነፍ ጠንካራ ክብረ ወሰን ቢኖራቸውም በዚህ ጨዋታ ምንም ነጥብ እንደማያገኙ እገምታለሁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37782861_fast.wav|14|ፎረስት በሜዳቸው ያለመሸነፍ ጠንካራ ክብረ ወሰን ቢኖራቸውም በዚህ ጨዋታ ምንም ነጥብ እንደማያገኙ እገምታለሁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37782861_slow.wav|14|ፎረስት በሜዳቸው ያለመሸነፍ ጠንካራ ክብረ ወሰን ቢኖራቸውም በዚህ ጨዋታ ምንም ነጥብ እንደማያገኙ እገምታለሁ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37791938.wav|14|በኢትዮጵያ ማኅበራዊ ሚዲያዎች ላይ የተጣለው ገደብ እንዲነሳ አምነስቲ ጠየቀ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37791938_fast.wav|14|በኢትዮጵያ ማኅበራዊ ሚዲያዎች ላይ የተጣለው ገደብ እንዲነሳ አምነስቲ ጠየቀ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37791938_slow.wav|14|በኢትዮጵያ ማኅበራዊ ሚዲያዎች ላይ የተጣለው ገደብ እንዲነሳ አምነስቲ ጠየቀ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37805175.wav|14|ባለፈው ሳምንት የተጠናቀቀ ሲሆን መንግሥት ምላሽ የማይሰጥ ከሆነም ላለፈው እሁድ ሰላማዊ ሰልፍ ጠርታ ነበር
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37805175_fast.wav|14|ባለፈው ሳምንት የተጠናቀቀ ሲሆን መንግሥት ምላሽ የማይሰጥ ከሆነም ላለፈው እሁድ ሰላማዊ ሰልፍ ጠርታ ነበር
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37805175_slow.wav|14|ባለፈው ሳምንት የተጠናቀቀ ሲሆን መንግሥት ምላሽ የማይሰጥ ከሆነም ላለፈው እሁድ ሰላማዊ ሰልፍ ጠርታ ነበር
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37805242.wav|14|በምሥራቅ አፍሪካዊቷ አገር ታንዛኒያ ውስጥ ንግግር ማካሄድ እንደሚጀምር ጨምረው አሳውቀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37805242_fast.wav|14|በምሥራቅ አፍሪካዊቷ አገር ታንዛኒያ ውስጥ ንግግር ማካሄድ እንደሚጀምር ጨምረው አሳውቀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37805242_slow.wav|14|በምሥራቅ አፍሪካዊቷ አገር ታንዛኒያ ውስጥ ንግግር ማካሄድ እንደሚጀምር ጨምረው አሳውቀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37805244.wav|14|ቲምቤ እና ቤተቦቹ አሁን የሚፈልጉት እርማቸውን አውጥተው ወደፊት መቀጠል ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37805244_fast.wav|14|ቲምቤ እና ቤተቦቹ አሁን የሚፈልጉት እርማቸውን አውጥተው ወደፊት መቀጠል ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37805244_slow.wav|14|ቲምቤ እና ቤተቦቹ አሁን የሚፈልጉት እርማቸውን አውጥተው ወደፊት መቀጠል ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37809551.wav|14|ከዚያም ወደ ቤቷ ወስዳው ከተራራ ላይ የሚዘራውን ዘር ሰጠችው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37809551_fast.wav|14|ከዚያም ወደ ቤቷ ወስዳው ከተራራ ላይ የሚዘራውን ዘር ሰጠችው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37809551_slow.wav|14|ከዚያም ወደ ቤቷ ወስዳው ከተራራ ላይ የሚዘራውን ዘር ሰጠችው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37814586.wav|14|ሱዳናውያን ከእናንተ መማር ይኖርባቸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37814586_fast.wav|14|ሱዳናውያን ከእናንተ መማር ይኖርባቸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37814586_slow.wav|14|ሱዳናውያን ከእናንተ መማር ይኖርባቸዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37817061.wav|14|የጾም ዓላማ ራስን በረሃብ መቅጣት አይደለም ከነፍስ ጋር በጥልቅ መነጋገር ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37817061_fast.wav|14|የጾም ዓላማ ራስን በረሃብ መቅጣት አይደለም ከነፍስ ጋር በጥልቅ መነጋገር ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_37817061_slow.wav|14|የጾም ዓላማ ራስን በረሃብ መቅጣት አይደለም ከነፍስ ጋር በጥልቅ መነጋገር ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_38630616.wav|14|ከሰይጣኖቹ አንዱ ይህ የሞት መድኃኒት ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_38630616_fast.wav|14|ከሰይጣኖቹ አንዱ ይህ የሞት መድኃኒት ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk111/common_voice_am_38630616_slow.wav|14|ከሰይጣኖቹ አንዱ ይህ የሞት መድኃኒት ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk112/common_voice_am_37790449.wav|15|አባት ልጁን ካደ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk112/common_voice_am_37790449_fast.wav|15|አባት ልጁን ካደ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk112/common_voice_am_37790449_slow.wav|15|አባት ልጁን ካደ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk112/common_voice_am_37790568.wav|15|የሰው ልጆች ምናልባትም ከመቶ ዓመት በላይም ሊኖሩ ይችላሉ ብለው ሳይንቲስቶች እንዲያስቡ አድርጓል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk112/common_voice_am_37790568_fast.wav|15|የሰው ልጆች ምናልባትም ከመቶ ዓመት በላይም ሊኖሩ ይችላሉ ብለው ሳይንቲስቶች እንዲያስቡ አድርጓል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk112/common_voice_am_37790568_slow.wav|15|የሰው ልጆች ምናልባትም ከመቶ ዓመት በላይም ሊኖሩ ይችላሉ ብለው ሳይንቲስቶች እንዲያስቡ አድርጓል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk112/common_voice_am_37790569.wav|15|ይህ ደግሞ አካላዊ ዕድገትን ብቻ የሚመለከት ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk112/common_voice_am_37790569_fast.wav|15|ይህ ደግሞ አካላዊ ዕድገትን ብቻ የሚመለከት ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk112/common_voice_am_37790569_slow.wav|15|ይህ ደግሞ አካላዊ ዕድገትን ብቻ የሚመለከት ነው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk122/common_voice_am_38224455.wav|26|በመስቀል ላይ የሚፈጸም ስቅላት እንዴት እና የት ተጀመረ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk122/common_voice_am_38224455_fast.wav|26|በመስቀል ላይ የሚፈጸም ስቅላት እንዴት እና የት ተጀመረ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk122/common_voice_am_38224455_slow.wav|26|በመስቀል ላይ የሚፈጸም ስቅላት እንዴት እና የት ተጀመረ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk124/common_voice_am_37938201.wav|28|እርሱም ግዴላችሁም ንገሩኝ አላቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk124/common_voice_am_37938201_fast.wav|28|እርሱም ግዴላችሁም ንገሩኝ አላቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk124/common_voice_am_37938201_slow.wav|28|እርሱም ግዴላችሁም ንገሩኝ አላቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk126/common_voice_am_38399414.wav|30|በእርግጥ ማሸነፍ ይገባቸው ነበር
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk126/common_voice_am_38399414_fast.wav|30|በእርግጥ ማሸነፍ ይገባቸው ነበር
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk126/common_voice_am_38399414_slow.wav|30|በእርግጥ ማሸነፍ ይገባቸው ነበር
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk128/common_voice_am_38629788.wav|32|በተደረገ ፍተሻም ሰዎቹ ወታደራዊ ዩኒፎርም የሚለብሱበት ቦታ እንደተገኘ ከንቲባው ጨምረው ገልፀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk128/common_voice_am_38629788_fast.wav|32|በተደረገ ፍተሻም ሰዎቹ ወታደራዊ ዩኒፎርም የሚለብሱበት ቦታ እንደተገኘ ከንቲባው ጨምረው ገልፀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk128/common_voice_am_38629788_slow.wav|32|በተደረገ ፍተሻም ሰዎቹ ወታደራዊ ዩኒፎርም የሚለብሱበት ቦታ እንደተገኘ ከንቲባው ጨምረው ገልፀዋል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk129/common_voice_am_38583156.wav|33|ሂደቱ በጣም ከባድ አስጨናቂ እንዲሁም ትርምስምሱ የወጣ ሊሆን ይችላል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk129/common_voice_am_38583156_fast.wav|33|ሂደቱ በጣም ከባድ አስጨናቂ እንዲሁም ትርምስምሱ የወጣ ሊሆን ይችላል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk129/common_voice_am_38583156_slow.wav|33|ሂደቱ በጣም ከባድ አስጨናቂ እንዲሁም ትርምስምሱ የወጣ ሊሆን ይችላል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk129/common_voice_am_38583158.wav|33|አንተ ከብቶች ስላሉህ መሬት እንድሰጥህ ከፈለክ የተወሰኑ ከብቶች ስጠኝ አለው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk129/common_voice_am_38583158_fast.wav|33|አንተ ከብቶች ስላሉህ መሬት እንድሰጥህ ከፈለክ የተወሰኑ ከብቶች ስጠኝ አለው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk129/common_voice_am_38583158_slow.wav|33|አንተ ከብቶች ስላሉህ መሬት እንድሰጥህ ከፈለክ የተወሰኑ ከብቶች ስጠኝ አለው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk130/common_voice_am_39638988.wav|35|የገጠማትን የውጭ ምንዛሪ እጥረት በመሸፈን አስፈላጊ ለሆኑ የገቢ ምርቶች ክፍያ ለመፈጸም ድጋፍ ያስፈልጋታል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk130/common_voice_am_39638988_fast.wav|35|የገጠማትን የውጭ ምንዛሪ እጥረት በመሸፈን አስፈላጊ ለሆኑ የገቢ ምርቶች ክፍያ ለመፈጸም ድጋፍ ያስፈልጋታል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk130/common_voice_am_39638988_slow.wav|35|የገጠማትን የውጭ ምንዛሪ እጥረት በመሸፈን አስፈላጊ ለሆኑ የገቢ ምርቶች ክፍያ ለመፈጸም ድጋፍ ያስፈልጋታል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk131/common_voice_am_39362772.wav|36|አብዛኞቹ መርሐግብር በማዘጋጀት ኮንቮይ መኪና አሰልፈው ወገኖቻቸውንና ጥቂት ዓለምአቀፍ ሠራተኞችን ይዘው በማምለጥ ከውጭ ሆነው ያያሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk131/common_voice_am_39362772_fast.wav|36|አብዛኞቹ መርሐግብር በማዘጋጀት ኮንቮይ መኪና አሰልፈው ወገኖቻቸውንና ጥቂት ዓለምአቀፍ ሠራተኞችን ይዘው በማምለጥ ከውጭ ሆነው ያያሉ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk131/common_voice_am_39362772_slow.wav|36|አብዛኞቹ መርሐግብር በማዘጋጀት ኮንቮይ መኪና አሰልፈው ወገኖቻቸውንና ጥቂት ዓለምአቀፍ ሠራተኞችን ይዘው በማምለጥ ከውጭ ሆነው ያያሉ
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk135/45_fast.wav|40|ዋናው ከገንዘብ የመግዛት አቅም ጋር መዳከም ጋር የሚያያዘው ጉዳይ የገበያ አለመረጋጋት ነው
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk135/45_slow.wav|40|ዋናው ከገንዘብ የመግዛት አቅም ጋር መዳከም ጋር የሚያያዘው ጉዳይ የገበያ አለመረጋጋት ነው
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk143/166_fast.wav|49|በእነዚህ እና መሰል ምክንያቶች ከተቀመጠው የትምህርት የጊዜ ሰሌዳ እንዲዘገዩ ይሆናል
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk143/166_slow.wav|49|በእነዚህ እና መሰል ምክንያቶች ከተቀመጠው የትምህርት የጊዜ ሰሌዳ እንዲዘገዩ ይሆናል
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk147/212_fast.wav|53|ከዚህ በተጨማሪ ደግሞ በቴክኖሎጂ እና በሮቦቲክስ ፈጠራ አፍሪካን በአስተማማኝ እጅ ላይ የማሳረፍ፣ የማስተላለፍ ህልም ይዘን ነው የተነሳነው
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk147/212_slow.wav|53|ከዚህ በተጨማሪ ደግሞ በቴክኖሎጂ እና በሮቦቲክስ ፈጠራ አፍሪካን በአስተማማኝ እጅ ላይ የማሳረፍ፣ የማስተላለፍ ህልም ይዘን ነው የተነሳነው
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk147/222_fast.wav|53|አሁን የተሰጣት ማዕረግ ለመረጃ ስብሰባ እና ስትራቴጂካዊ ስምሪት ለማድረግ ሊጠቅማት እንደሚችል ይታመናል
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk147/222_slow.wav|53|አሁን የተሰጣት ማዕረግ ለመረጃ ስብሰባ እና ስትራቴጂካዊ ስምሪት ለማድረግ ሊጠቅማት እንደሚችል ይታመናል
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk148/231_fast.wav|54|ከዚያ በኋላ ግን ጉዳቶች እየገጠሙት ሩጫውን ሲያስተጓጉሉ ተስተውሏል
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk148/231_slow.wav|54|ከዚያ በኋላ ግን ጉዳቶች እየገጠሙት ሩጫውን ሲያስተጓጉሉ ተስተውሏል
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk154/322_fast.wav|61|በዩናይትድ ኪንግደም የጥገኝነት ጠያቂዎች ሆቴል ውስጥ የምትኖረው የብስክሌት ሻምፒዮኗ ትርሐስ
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk154/322_slow.wav|61|በዩናይትድ ኪንግደም የጥገኝነት ጠያቂዎች ሆቴል ውስጥ የምትኖረው የብስክሌት ሻምፒዮኗ ትርሐስ
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk163/454_fast.wav|71|ለመለኮት ወርድና ቁመት ላይና ታች ቀኝና ግራ ያለው አይደለም በሁሉ የመላ ነው እንጂ ።
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk163/454_slow.wav|71|ለመለኮት ወርድና ቁመት ላይና ታች ቀኝና ግራ ያለው አይደለም በሁሉ የመላ ነው እንጂ ።
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk167/512_fast.wav|75|ደንበኞቻችን ሰነዱ ላይ የፈረሙት ነገር የለም፣ ሰነዱም ላይ እነሱን የሚጠቅስ ምንም ነገር የለም" የሚል መከራከሪያ መቅረቡን አቶ ቱሊ ተናግረዋል
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk167/512_slow.wav|75|ደንበኞቻችን ሰነዱ ላይ የፈረሙት ነገር የለም፣ ሰነዱም ላይ እነሱን የሚጠቅስ ምንም ነገር የለም" የሚል መከራከሪያ መቅረቡን አቶ ቱሊ ተናግረዋል
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk167/517_fast.wav|75|አንዳንዶች እንዲያውም ይህንን ሰዓት መልሶ ለማሻሻል ዓመታትን ሊጠይቅ ይችላል እያሉ ነው።
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk167/517_slow.wav|75|አንዳንዶች እንዲያውም ይህንን ሰዓት መልሶ ለማሻሻል ዓመታትን ሊጠይቅ ይችላል እያሉ ነው።
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk170/565_fast.wav|79|ከመጽሐፍ ሽያጭ ሃብታም ደጋግ ሰዎችም ሆነ ሌሎች ኢኖቬቲቭ መንገዶችን በመፈለግ የድህነትን መጠን እየቀነስን አገርን እያለበስን ነው
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk170/565_slow.wav|79|ከመጽሐፍ ሽያጭ ሃብታም ደጋግ ሰዎችም ሆነ ሌሎች ኢኖቬቲቭ መንገዶችን በመፈለግ የድህነትን መጠን እየቀነስን አገርን እያለበስን ነው
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk171/575_fast.wav|80|ሁሉ ነገር ጨለማ ከሆነብን ጨለማ ውሰጥ ያለነው እኛ አይደለንም
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk171/575_slow.wav|80|ሁሉ ነገር ጨለማ ከሆነብን ጨለማ ውሰጥ ያለነው እኛ አይደለንም
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk172/588_fast.wav|81|በመጀመሪያ ደረጃ መደረግ ያለበት የትርክት ለውጥ እንደሆነ ጠቅሰው ወያኔ ብልጽግና የሚለው መቅረት አለበት ሲሉም ተናግረዋል
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk172/588_slow.wav|81|በመጀመሪያ ደረጃ መደረግ ያለበት የትርክት ለውጥ እንደሆነ ጠቅሰው ወያኔ ብልጽግና የሚለው መቅረት አለበት ሲሉም ተናግረዋል
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk177/668_fast.wav|86|የአርባ ምንጭ ዩኒቨርሲቲ እንሰት ከኢትዮጵያ አልፎ በዓለም ደረጃ እንዲታወቅ ከቆጮ እንደ ኬክ ያሉ ምግቦች መሥራት ይቻላል አለ
+/home/eliora/projects/vits_for_tts/prepared_amharic/wavs_16k/spk177/668_slow.wav|86|የአርባ ምንጭ ዩኒቨርሲቲ እንሰት ከኢትዮጵያ አልፎ በዓለም ደረጃ እንዲታወቅ ከቆጮ እንደ ኬክ ያሉ ምግቦች መሥራት ይቻላል አለ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk184/02_d502032.wav|94|አኔልካ ከሺ ማይክል ጋር በተደጋጋሚ ተገናኝቶ ያውቃቸው ናቸው፤ ኳሶች የሚያስቆጩ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk184/02_d502032_fast.wav|94|አኔልካ ከሺ ማይክል ጋር በተደጋጋሚ ተገናኝቶ ያውቃቸው ናቸው፤ ኳሶች የሚያስቆጩ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk184/02_d502032_slow.wav|94|አኔልካ ከሺ ማይክል ጋር በተደጋጋሚ ተገናኝቶ ያውቃቸው ናቸው፤ ኳሶች የሚያስቆጩ ናቸው
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk190/08_d508022.wav|101|በልጅነት ዘመናቸው ጊዜ የሙት ልጅ ሆነውም ባገኙት ብልጫ ወደ ኤደንብራ እንግሊዝ በመላክ የመጀመሪያው ተማሪ ነበሩ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk190/08_d508022_fast.wav|101|በልጅነት ዘመናቸው ጊዜ የሙት ልጅ ሆነውም ባገኙት ብልጫ ወደ ኤደንብራ እንግሊዝ በመላክ የመጀመሪያው ተማሪ ነበሩ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk190/08_d508022_slow.wav|101|በልጅነት ዘመናቸው ጊዜ የሙት ልጅ ሆነውም ባገኙት ብልጫ ወደ ኤደንብራ እንግሊዝ በመላክ የመጀመሪያው ተማሪ ነበሩ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk191/09_d509022.wav|102|በነዚህ ጠማማ ክፉ አሳቢዎች ምክንያት የማንነት ህይወት የሚገፈበርበት አለም እስከመሆን ደርሳለች
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk191/09_d509022_fast.wav|102|በነዚህ ጠማማ ክፉ አሳቢዎች ምክንያት የማንነት ህይወት የሚገፈበርበት አለም እስከመሆን ደርሳለች
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk191/09_d509022_slow.wav|102|በነዚህ ጠማማ ክፉ አሳቢዎች ምክንያት የማንነት ህይወት የሚገፈበርበት አለም እስከመሆን ደርሳለች
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk191/09_d509034.wav|102|ግንኙነታችን ደግሞ ወደ ሞቀ ሁኔታ ተመላልሷል ብለዋል አንድ ከፍተኛ የጅቡቲ ባለስልጣን ለኢሪን
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk191/09_d509034_fast.wav|102|ግንኙነታችን ደግሞ ወደ ሞቀ ሁኔታ ተመላልሷል ብለዋል አንድ ከፍተኛ የጅቡቲ ባለስልጣን ለኢሪን
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk191/09_d509034_slow.wav|102|ግንኙነታችን ደግሞ ወደ ሞቀ ሁኔታ ተመላልሷል ብለዋል አንድ ከፍተኛ የጅቡቲ ባለስልጣን ለኢሪን
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk193/11_d511026.wav|104|ኢትዮጵያ ሰላም ፈላጊ በመመስሌ እያደረገች ያለችውን ደባ ለማምከን እና ሦስተኛውን ዙር ወረራ ለመደምሰስ ዝግጁ ነን ሲሉ መተዳደራቸው ተደምጥቷል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk193/11_d511026_fast.wav|104|ኢትዮጵያ ሰላም ፈላጊ በመመስሌ እያደረገች ያለችውን ደባ ለማምከን እና ሦስተኛውን ዙር ወረራ ለመደምሰስ ዝግጁ ነን ሲሉ መተዳደራቸው ተደምጥቷል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk193/11_d511026_slow.wav|104|ኢትዮጵያ ሰላም ፈላጊ በመመስሌ እያደረገች ያለችውን ደባ ለማምከን እና ሦስተኛውን ዙር ወረራ ለመደምሰስ ዝግጁ ነን ሲሉ መተዳደራቸው ተደምጥቷል
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk196/14_d514025.wav|107|የኢትዮጵያ ሁለት ተዋጊ ጀቶች በአስራ ሁለት ቦንብ የአሰብን አየርጣቢያ መምታታቸው ተረጋገጠ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk196/14_d514025_fast.wav|107|የኢትዮጵያ ሁለት ተዋጊ ጀቶች በአስራ ሁለት ቦንብ የአሰብን አየርጣቢያ መምታታቸው ተረጋገጠ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk196/14_d514025_slow.wav|107|የኢትዮጵያ ሁለት ተዋጊ ጀቶች በአስራ ሁለት ቦንብ የአሰብን አየርጣቢያ መምታታቸው ተረጋገጠ
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk196/14_d514030.wav|107|ግን በጣም ጥሩ ይሆናል የሚል ሀሳብ አልነበረኝም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk196/14_d514030_fast.wav|107|ግን በጣም ጥሩ ይሆናል የሚል ሀሳብ አልነበረኝም
+/home/eliora/projects/vits_for_tts/amharic_dataset/wav/spk196/14_d514030_slow.wav|107|ግን በጣም ጥሩ ይሆናል የሚል ሀሳብ አልነበረኝም

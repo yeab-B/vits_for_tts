@@ -1,0 +1,19 @@
+{
+  "csv_path": "amharic_dataset/CAC_DA_TTS_am_augmented.csv",
+  "output_dir": "prepared_amharic",
+  "target_sr": 16000,
+  "total_valid": 27387,
+  "n_speakers": 165,
+  "train_count": 26278,
+  "val_count": 552,
+  "test_count": 557,
+  "total_hours": 49.971,
+  "skipped": {
+    "missing": 9790,
+    "corrupted": 733,
+    "duration": 529,
+    "empty_text": 0,
+    "augmented_excluded": 0,
+    "unknown_chars": 0
+  }
+}

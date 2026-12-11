@@ -47,7 +47,15 @@ cd ..
 
 
 ## Kaggle GPU Setup & Validation
-To validate the environment, monotonic alignment build, and CUDA training/inference on Kaggle with GPU enabled, open and run [VITS_Environment_Repair_and_GPU_Test.ipynb](VITS_Environment_Repair_and_GPU_Test.ipynb).
+For the complete, staged project inspection and Kaggle GPU workflow, open and run [VITS_Kaggle_Complete_Debug_and_Training.ipynb](VITS_Kaggle_Complete_Debug_and_Training.ipynb). The earlier [environment smoke test](VITS_Environment_Repair_and_GPU_Test.ipynb) remains available for a quick CUDA check.
+
+The repository includes an Amharic data subset under `prepared_amharic/wavs_16k`. Its filelists were generated on another machine and store that machine's absolute audio paths. `data_utils.py` now resolves those entries against the included `wavs_16k` tree when the original path is unavailable. Train the multi-speaker model with:
+
+```sh
+python train_ms.py -c configs/amharic_base.json -m amharic_base
+```
+
+This requires a CUDA GPU. The included subset is much smaller than the original manifest's recorded 27,387 items, so inspect and validate the actual resolved files before training.
 
 
 ## Training Example

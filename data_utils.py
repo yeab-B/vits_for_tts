@@ -1,6 +1,7 @@
 import time
 import os
 import random
+from pathlib import Path
 import numpy as np
 import torch
 import torch.utils.data
@@ -9,6 +10,49 @@ import commons
 from mel_processing import spectrogram_torch
 from utils import load_wav_to_torch, load_filepaths_and_text
 from text import text_to_sequence, cleaned_text_to_sequence
+
+
+def _text_to_ids(text, hparams):
+    """Encode cleaned text with an optional language-specific vocabulary."""
+    language = getattr(hparams, "language", None)
+    if language:
+        try:
+            from languages import get_language
+        except ImportError as exc:
+            raise RuntimeError(
+                f"Config requests language {language!r}, but the languages package is missing."
+            ) from exc
+        lang = get_language(language)
+        return lang.cleaned_text_to_sequence(lang.clean(text, hparams.text_cleaners))
+    if getattr(hparams, "cleaned_text", False):
+        return cleaned_text_to_sequence(text)
+    return text_to_sequence(text, hparams.text_cleaners)
+
+
+def _resolve_audio_path(audiopath):
+    """Resolve a manifest audio path, including manifests moved with a dataset.
+
+    Prepared datasets may be mounted under a different root on Kaggle. In that
+    case, preserve the path below the dataset's ``wavs_16k`` directory and
+    resolve it relative to this repository (or its parent).
+    """
+    path = Path(audiopath).expanduser()
+    if path.is_file():
+        return str(path)
+
+    parts = path.parts
+    if "wavs_16k" in parts:
+        relative = Path(*parts[parts.index("wavs_16k"):])
+        repo_root = Path(__file__).resolve().parent
+        for root in (repo_root, repo_root.parent):
+            candidate = root / relative
+            if candidate.is_file():
+                return str(candidate)
+
+    raise FileNotFoundError(
+        f"Audio file from manifest does not exist: {audiopath}. "
+        "Mount or extract the dataset so its wavs_16k directory is available."
+    )
 
 
 class TextAudioLoader(torch.utils.data.Dataset):
@@ -20,6 +64,7 @@ class TextAudioLoader(torch.utils.data.Dataset):
     def __init__(self, audiopaths_and_text, hparams):
         self.audiopaths_and_text = load_filepaths_and_text(audiopaths_and_text)
         self.text_cleaners  = hparams.text_cleaners
+        self.hparams = hparams
         self.max_wav_value  = hparams.max_wav_value
         self.sampling_rate  = hparams.sampling_rate
         self.filter_length  = hparams.filter_length 
@@ -49,6 +94,7 @@ class TextAudioLoader(torch.utils.data.Dataset):
         audiopaths_and_text_new = []
         lengths = []
         for audiopath, text in self.audiopaths_and_text:
+            audiopath = _resolve_audio_path(audiopath)
             if self.min_text_len <= len(text) and len(text) <= self.max_text_len:
                 audiopaths_and_text_new.append([audiopath, text])
                 lengths.append(os.path.getsize(audiopath) // (2 * self.hop_length))
@@ -81,10 +127,7 @@ class TextAudioLoader(torch.utils.data.Dataset):
         return spec, audio_norm
 
     def get_text(self, text):
-        if self.cleaned_text:
-            text_norm = cleaned_text_to_sequence(text)
-        else:
-            text_norm = text_to_sequence(text, self.text_cleaners)
+        text_norm = _text_to_ids(text, self.hparams)
         if self.add_blank:
             text_norm = commons.intersperse(text_norm, 0)
         text_norm = torch.LongTensor(text_norm)
@@ -158,6 +201,7 @@ class TextAudioSpeakerLoader(torch.utils.data.Dataset):
     def __init__(self, audiopaths_sid_text, hparams):
         self.audiopaths_sid_text = load_filepaths_and_text(audiopaths_sid_text)
         self.text_cleaners = hparams.text_cleaners
+        self.hparams = hparams
         self.max_wav_value = hparams.max_wav_value
         self.sampling_rate = hparams.sampling_rate
         self.filter_length  = hparams.filter_length
@@ -186,6 +230,7 @@ class TextAudioSpeakerLoader(torch.utils.data.Dataset):
         audiopaths_sid_text_new = []
         lengths = []
         for audiopath, sid, text in self.audiopaths_sid_text:
+            audiopath = _resolve_audio_path(audiopath)
             if self.min_text_len <= len(text) and len(text) <= self.max_text_len:
                 audiopaths_sid_text_new.append([audiopath, sid, text])
                 lengths.append(os.path.getsize(audiopath) // (2 * self.hop_length))
@@ -219,10 +264,7 @@ class TextAudioSpeakerLoader(torch.utils.data.Dataset):
         return spec, audio_norm
 
     def get_text(self, text):
-        if self.cleaned_text:
-            text_norm = cleaned_text_to_sequence(text)
-        else:
-            text_norm = text_to_sequence(text, self.text_cleaners)
+        text_norm = _text_to_ids(text, self.hparams)
         if self.add_blank:
             text_norm = commons.intersperse(text_norm, 0)
         text_norm = torch.LongTensor(text_norm)
